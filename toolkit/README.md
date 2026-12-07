@@ -19,7 +19,7 @@ Mathlib version our proofs use (August 2026), not yet against the latest Mathlib
 
 | Kit | What it gives | Built for |
 |---|---|---|
-| Planar maps and circle packings | combinatorial planar maps, circle packing layout and injectivity | mo-211782 |
+| Circle packings | radii by a variational argument, layout, and non-overlap by crossing counts (on top of a credited planar-map kit by other Left to Solve contributors) | mo-211782 |
 | Kasteleyn signings | determinants that count perfect matchings of planar bipartite graphs | mo-317026, reused in mo-273408 |
 | Jack polynomials | the Knop–Sahi combinatorial formula and the dual Cauchy identity | mo-474925 |
 | Explicit formula for primes | the von Mangoldt explicit formula with full convergence | mo-357739, reused in mo-386777 |
