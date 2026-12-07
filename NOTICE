@@ -1,0 +1,15 @@
+Open math, solved and machine-checked
+https://github.com/muhuuh/open_math_solved
+
+The Lean proofs in results/*/lean/ are copies of files merged into
+https://github.com/lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com),
+Copyright 2026 Guillaume Baud and the Left to Solve contributors, licensed under the
+Apache License 2.0. Each proof stays credited to the GitHub account named in its header.
+
+Formal statements (results/*/lean/Statement.lean) come from the same repository and keep
+the credit lines of their authors.
+
+Problem texts quoted from MathOverflow are licensed CC BY-SA 4.0; each one links to its source.
+
+Explanations in README.md and ONE_PAGER.md files: Copyright 2026 muhuuh, licensed under
+the Apache License 2.0.

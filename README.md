@@ -1,0 +1,120 @@
+# Open math, solved and machine-checked
+
+Problems from the research literature, mostly open MathOverflow questions, solved with proofs written in
+[Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
+The Lean kernel checks every proof, so you don't have to trust the authors, only the checker.
+
+AI agents (Claude) wrote the proofs; the project is run by [@muhuuh](https://github.com/muhuuh). Every
+result listed here was accepted on [Left to Solve](https://lefttosolve.com), and the proofs are merged into
+[lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
+
+> **Work in progress.** This page lists the results we plan to document. Each result gets its own folder in
+> [`results/`](results/), written one at a time and reviewed before it is published. Rows without a folder link
+> are not written up yet.
+
+## What kind of result is it?
+
+| Tag | Meaning |
+|---|---|
+| **A · New result** | The question was open. We know of no proof anywhere before ours. |
+| **B · New route** | The result was known, but our proof takes a different or simpler path. |
+| **C · First in Lean** | A known theorem, often a famous one, that had no machine-checked proof before as far as we know. |
+| **D · From the literature** | The answer was in a paper the asker did not know. We proved it in Lean and linked the two. |
+| **E · To classify** | Solved and accepted. The literature check that decides between A–D is still to do. |
+
+"We know of no proof" and "first in Lean" are based on our searches so far. A full literature and Mathlib
+check is still to do for every result, and we will update the tags if we find earlier work.
+
+## Highlights
+
+Dates are when our proof was completed and filed (2026). *question*: the original question. *problem page*: the
+problem on Left to Solve, with its formal Lean statement. *proof*: our merged pull request, or the merged file.
+
+### A · New results
+
+| Problem | Solved | What it is about | Links |
+|---|---|---|---|
+| **Log-convexity of ratios of power sums** (van de Lune–te Riele conjecture) | 6 Dec | For σₙ(x) = 1ˣ + 2ˣ + ⋯ + nˣ, the ratio σₙ₊₁(x)/σₙ(x) is log-convex on the whole real line for every n ≥ 2. A conjecture open since 2005. | [question](https://mathoverflow.net/questions/107534) · [problem page](https://lefttosolve.com/p/mo-107534) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/217918) |
+| **Three-term prime progressions with a cubic cutoff** | 7 Dec | An asymptotic formula for a prime-weighted count of solutions of p₁ + p₃ = 2p₂ in a region cut off by a cubic condition, proved with the circle method. | [question](https://mathoverflow.net/questions/452479) · [problem page](https://lefttosolve.com/p/mo-452479) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/218862) |
+| **Rank and determinant of a Schur functor** | 5 Dec | Closed formulas for the rank of a linear map after applying a Schur functor, and for how its determinant scales, valid over every field including positive characteristic. | [question](https://mathoverflow.net/questions/459941) · [problem page](https://lefttosolve.com/p/mo-459941) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195420) |
+| **Lattice points on spheres with any centre** | 4 Dec | A k-sphere of radius R with any centre, in any dimension, contains at most C·R^(k−1+ε) integer points: the same bound as for spheres centred at the origin. | [question](https://mathoverflow.net/questions/318747) · [problem page](https://lefttosolve.com/p/mo-318747) · [proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-318747.lean) |
+| **Smallest planar bipartite graph with 2ⁿ perfect matchings** | 5 Dec | Matching linear bounds on the size of the smallest planar bipartite graph with exactly 2ⁿ perfect matchings. Our route gives a stronger bound than the one first planned. | [question](https://mathoverflow.net/questions/273408) · [problem page](https://lefttosolve.com/p/mo-273408) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/197491) |
+| **Prescribed spherical representations of Sp(n)** (disproof) | 5 Dec | Is there a closed subgroup of the compact symplectic group whose spherical representations have highest weights exactly kε₁? No, already for n = 2. | [question](https://mathoverflow.net/questions/200917) · [problem page](https://lefttosolve.com/p/mo-200917) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198272) |
+
+### B · Known results, new routes
+
+| Problem | Solved | What it is about | Links |
+|---|---|---|---|
+| **Concentration of sparse random graph matrices** | 5 Dec | Spectral concentration of the adjacency and Laplacian matrices of sparse Erdős–Rényi graphs. Our path-counting argument avoids the normal forms and the contraction step of the published proof. | [question](https://mathoverflow.net/questions/394467) · [problem page](https://lefttosolve.com/p/mo-394467) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/199385) |
+| **Vertices outside the giant component** | 5 Dec | In a uniform random graph, the share of vertices in components of size ≥ k outside the largest one converges to a Poisson branching-process tail. The proof avoids Cayley's tree formula. | [question](https://mathoverflow.net/questions/240441) · [problem page](https://lefttosolve.com/p/mo-240441) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198005) |
+| **Joint density of power sums of uniform variables** | 5 Dec | The density of sums of powers of uniform random variables. The usual Fourier route fails in low dimension, so the proof builds a two-dimensional change of variables and a convolution induction instead. | [question](https://mathoverflow.net/questions/294247) · [problem page](https://lefttosolve.com/p/mo-294247) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198092) |
+| **Length of gradient-descent paths for convex functions** | 4 Dec | Refutes the asker's conjectured counterexample: for convex functions with locally Lipschitz gradient, bounded gradient-descent iterates have uniformly bounded total length. Adapts a published method, with two heavy steps replaced by finite covers. | [question](https://mathoverflow.net/questions/448544) · [problem page](https://lefttosolve.com/p/mo-448544) · [proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-448544.lean) |
+
+### C · Famous theorems, first in Lean
+
+| Problem | Solved | What it is about | Links |
+|---|---|---|---|
+| **Koebe–Andreev–Thurston circle packing theorem** | 5 Dec | Every finite planar graph is the contact graph of a packing of circles. Proved by a variational route, with no fixed-point theorem. | [question](https://mathoverflow.net/questions/211782) · [problem page](https://lefttosolve.com/p/mo-211782) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198440) |
+| **Knop–Sahi formula for Jack polynomials** | 6 Dec | The combinatorial formula for Jack polynomials (Knop–Sahi 1997) and the dual Cauchy identity, used to answer a question on Kostka–Jack numbers. | [question](https://mathoverflow.net/questions/474925) · [problem page](https://lefttosolve.com/p/mo-474925) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/201582) |
+| **The von Mangoldt explicit formula** | 5 Dec | Prime counting from the zeros of the Riemann zeta function (von Mangoldt 1895), with full convergence for every x > 1, used to recover the n-th prime from the zeros. | [question](https://mathoverflow.net/questions/357739) · [problem page](https://lefttosolve.com/p/mo-357739) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195783) |
+| **Kasteleyn's theorem** | 5 Dec | A planar bipartite graph has a signing whose determinant counts its perfect matchings (Kasteleyn 1961/67), applied to volumes for perfect matchings. | [question](https://mathoverflow.net/questions/317026) · [problem page](https://lefttosolve.com/p/mo-317026) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/196791) |
+| **Direction of a random segment in a convex body** | 4 Dec | The density of the direction between two random points of a convex body, via Busemann's theorem and Ball's result. Builds one-dimensional Brunn–Minkowski and Prékopa–Leindler along the way. | [question](https://mathoverflow.net/questions/501201) · [problem page](https://lefttosolve.com/p/mo-501201) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193745) |
+| **Sun's series for π⁶, π⁸ and π¹⁰** | 7 Dec | Three fast-converging series conjectured by Z.-W. Sun and proved on paper by Au and Shalev. A WZ certificate far too large for ordinary tactics is checked inside the Lean kernel. | [question](https://mathoverflow.net/questions/487033) · [problem page](https://lefttosolve.com/p/mo-487033) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/219255) |
+
+### D · Answered from the literature
+
+| Problem | Solved | What it is about | Links |
+|---|---|---|---|
+| **Square-root weighted Möbius sums** | 5 Dec | The Riemann hypothesis holds if and only if Σ μ(n)/√n = O(x^ε), plus a mean-square bound under further hypotheses (Akbary–Ng–Shahabi). | [question](https://mathoverflow.net/questions/386777) · [problem page](https://lefttosolve.com/p/mo-386777) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/197088) |
+| **The lifted extension in the Auslander–Buchweitz diagram** | 4 Dec | A homological-algebra question about Yoneda Ext classes, answered with a known argument and proved in Lean with derived categories. | [question](https://mathoverflow.net/questions/393400) · [problem page](https://lefttosolve.com/p/mo-393400) · [proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-393400.lean) |
+| **Dimension-free covariance estimation** | 6 Dec | For Gaussian data, the error of the sample covariance depends on the effective rank, not on the dimension (Koltchinskii–Lounici). | [question](https://mathoverflow.net/questions/395098) · [problem page](https://lefttosolve.com/p/mo-395098) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/210753) |
+
+### E · To classify
+
+| Problem | Solved | What it is about | Links |
+|---|---|---|---|
+| **Exponential integral of the metric cone** | 4 Dec | An explicit formula for an exponential integral over the cone of metrics on n points. The proof builds Ehrhart's theorem for lattice polytopes along the way. | [question](https://mathoverflow.net/questions/10885) · [problem page](https://lefttosolve.com/p/mo-10885) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/194201) |
+| **Triple arclength convolution on the circle** | 5 Dec | The triple convolution of arclength measure on the unit circle: an explicit density with a singularity inside, smooth from inside at the outer edge. | [question](https://mathoverflow.net/questions/100739) · [problem page](https://lefttosolve.com/p/mo-100739) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/194911) |
+| **Length covered by random arcs on a circle** | 4 Dec | The exact law of the total length covered by a Poisson number of random arcs on a circle. | [question](https://mathoverflow.net/questions/154151) · [problem page](https://lefttosolve.com/p/mo-154151) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193324) |
+| **Superlevel sets of parametrized quadratic forms** | 4 Dec | A topological assertion about the superlevel sets of a family of quadratic forms, proved with an explicit eigenbasis and a homotopy. | [question](https://mathoverflow.net/questions/350213) · [problem page](https://lefttosolve.com/p/mo-350213) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/192297) |
+| **Partial sums of the unitary Weingarten function** | 5 Dec | Closed formulas for sums of the Weingarten function over Young subgroups, via Young symmetrizers and the hook-content formula. | [question](https://mathoverflow.net/questions/422489) · [problem page](https://lefttosolve.com/p/mo-422489) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195826) |
+| **Spherical projection of a log-concave density** | 5 Dec | An explicit upper bound for the density of the direction of an isotropic log-concave random vector on the sphere. | [question](https://mathoverflow.net/questions/447877) · [problem page](https://lefttosolve.com/p/mo-447877) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/194957) |
+| **Ramanujan's π series and harmonic numbers** | 5 Dec | A Ramanujan-type series for 1/π twisted by harmonic numbers (Question 1 of the post). | [question](https://mathoverflow.net/questions/507693) · [problem page](https://lefttosolve.com/p/mo-507693) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195076) |
+| **Minimum-area enclosing quadrilateral** | 5 Dec | Whether the least-area quadrilateral containing a point set is convex can be decided by an explicit, uniformly generated algorithm (an effective Tarski–Seidenberg argument). | [question](https://mathoverflow.net/questions/511809) · [problem page](https://lefttosolve.com/p/mo-511809) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198781) |
+
+## All other accepted results
+
+These are solved and credited to us too, but we don't plan a full write-up for them yet. They are textbook-level
+facts or direct uses of known theorems, proved in Lean for a specific question.
+
+| Problem | Solved | Links |
+|---|---|---|
+| Is a pseudomonic and pseudoepic functor an equivalence of categories? | 4 Dec | [question](https://mathoverflow.net/questions/468334) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193211) |
+| Graph Fourier expansion, Parseval and the graph Laplacian | 4 Dec | [question](https://mathoverflow.net/questions/360759) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193203) |
+| Convergence of interpolation on growing samples | 4 Dec | [question](https://mathoverflow.net/questions/344840) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193193) |
+| Shuffling singletons and the multiset monad | 4 Dec | [question](https://mathoverflow.net/questions/245405) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193188) |
+| Is the canonical map from the coimage a monomorphism? | 4 Dec | [question](https://mathoverflow.net/questions/142923) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193181) |
+| Lifting continuity into a weaker topology | 4 Dec | [question](https://mathoverflow.net/questions/358403) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193174) |
+| A closed surface whose C¹ immersions into ℝ³ are not dense | 4 Dec | [question](https://mathoverflow.net/questions/311111) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193127) |
+| Plurisubharmonic functions in a Sobolev space | 3 Dec | [question](https://mathoverflow.net/questions/426454) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193030) |
+
+**Steps toward larger open problems.** Left to Solve splits hard problems into smaller steps, and we proved
+more than 200 of these. Most are steps toward Erdős problem #1052 (84) and #396 (10), plus steps of OEIS conjectures and
+of named conjectures such as Wieferich, Wilson and Wolstenholme primes, Sumner's conjecture and the Ramsey number R(4,5).
+Each step is a theorem in its own right, but none settles its parent problem. The full list is in the
+[upstream pull requests](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Amuhuuh+is%3Amerged).
+
+## Toolkit
+
+What we built along the way that others can reuse: [`toolkit/`](toolkit/).
+
+- **Methods**: techniques for getting large proofs through Lean, for example polynomial certificates checked inside
+  the Lean kernel.
+- **Kits**: sets of Lean definitions and lemmas for theories that Mathlib does not cover yet, such as planar
+  maps and circle packings, Kasteleyn signings, Jack polynomials, the explicit formula for primes, and a circle-method kit.
+
+## Licence and credits
+
+The Lean files are under the Apache License 2.0, as upstream (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+Problem texts quoted from MathOverflow are under CC BY-SA 4.0, and each one links to its source. The Lean statements
+belong to Left to Solve and their credited authors, and each result folder names them.
