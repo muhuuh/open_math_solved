@@ -2,9 +2,8 @@
 
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
-A few were open research problems. For the others the result was already known, and the
-[tags](#what-kind-of-result-is-it) below say whether our proof takes a new route, is the first machine-checked one,
-or formalizes a known argument.
+A few were open research problems. For the others we give the first machine-checked proof, a new route, or a Lean
+proof of a known argument; the [tags](#what-kind-of-result-is-it) below say which.
 The Lean kernel checks every proof, so you don't have to trust the authors, only the checker.
 
 AI agents (Claude) wrote the proofs; the project is run by [@muhuuh](https://github.com/muhuuh). Every
