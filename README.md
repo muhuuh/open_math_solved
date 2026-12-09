@@ -8,9 +8,10 @@ AI agents (Claude) wrote the proofs; the project is run by [@muhuuh](https://git
 result listed here was accepted on [Left to Solve](https://lefttosolve.com), and the proofs are merged into
 [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
 
-> **Work in progress.** This page lists the results we plan to document. Each result gets its own folder in
-> [`results/`](results/), written one at a time and reviewed before it is published. Rows without a folder link
-> are not written up yet.
+> **Work in progress.** We’re just getting started. Over time, we’ll publish a detailed write-up for each
+> problem listed here, explaining the question, how the Lean proof works, and how it relates to earlier work.
+> Reviewed write-ups will appear in [`results/`](results/). In the meantime, the highlights below link to the
+> original questions and proofs.
 
 ## What kind of result is it?
 
@@ -34,7 +35,7 @@ problem on Left to Solve, with its formal Lean statement. *proof*: our merged pu
 
 | Problem | Solved | What it is about | Links |
 |---|---|---|---|
-| **Log-convexity of ratios of power sums** (van de Lune–te Riele conjecture) | 6 Dec | For σₙ(x) = 1ˣ + 2ˣ + ⋯ + nˣ, the ratio σₙ₊₁(x)/σₙ(x) is log-convex on the whole real line for every n ≥ 2. Settles the MathOverflow question and, with a short analyticity argument for strictness, the conjecture from 2005. (The report's stronger form, a positive second derivative everywhere, is not covered.) | [question](https://mathoverflow.net/questions/107534) · [problem page](https://lefttosolve.com/p/mo-107534) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/217918) |
+| **Log-convexity of ratios of power sums** (van de Lune–te Riele conjecture, 2005) | 6 Dec | For σₙ(x) = 1ˣ + 2ˣ + ⋯ + nˣ, the ratio σₙ₊₁(x)/σₙ(x) is log-convex on the whole real line for every n ≥ 2: raising the exponent in equal steps multiplies the ratio by ever larger factors. Settles the MathOverflow question (checked by Lean) and, with a short written argument, strict log-convexity, form (A) of the 2005 conjecture. The pointwise form, a strictly positive second derivative everywhere, stays open. | [write-up](results/mo-107534-log-convexity-of-power-sum-ratios/) · [question](https://mathoverflow.net/questions/107534) · [problem page](https://lefttosolve.com/p/mo-107534) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/217918) |
 | **Three-term prime progressions with a cubic cutoff** | 7 Dec | An asymptotic formula for a prime-weighted count of solutions of p₁ + p₃ = 2p₂ in a region cut off by a cubic condition. T. Tao outlined the circle-method strategy in a comment; this is the first complete proof we know of. | [question](https://mathoverflow.net/questions/452479) · [problem page](https://lefttosolve.com/p/mo-452479) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/218862) |
 | **Joint density of power sums of uniform variables** | 5 Dec | The density of sums of powers of uniform random variables. The usual Fourier route fails in low dimension, so the proof builds a two-dimensional change of variables and a convolution induction instead. The uniform local limit after explicit normalization has no earlier proof that we know of. *(Provisional A: still to be compared with the local-limit literature.)* | [question](https://mathoverflow.net/questions/294247) · [problem page](https://lefttosolve.com/p/mo-294247) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198092) |
 
