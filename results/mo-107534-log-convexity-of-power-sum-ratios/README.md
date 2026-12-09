@@ -1,4 +1,4 @@
-# Ratios of consecutive power sums are log-convex: the van de Lune–te Riele conjecture (MathOverflow 107534)
+# Ratios of consecutive power sums are log-convex, as van de Lune and te Riele conjectured in 2005 (MathOverflow 107534)
 
 Let $\sigma_n(x)=1^x+2^x+\cdots+n^x$. For every integer $n\ge 2$, the function $x\mapsto \sigma_{n+1}(x)/\sigma_n(x)$ is log-convex on all of $\mathbb R$. This answers MathOverflow 107534 exactly as asked. The proof is a single 9,522-line Lean 4 file built on Mathlib. AI agents (Claude) wrote it, and the Lean kernel checked it using only the standard axioms. A short pen-and-paper argument upgrades the result to strict log-convexity. The question comes from Conjecture 1 of van de Lune and te Riele's 2005 CWI report, which lists six forms that it calls equivalent. The strongest, $(\log Q_n)''>0$ at every point, remains open outside the cases noted in [Scope](#scope-relative-to-the-2005-conjecture).
 
@@ -35,7 +35,7 @@ theorem main :
 
 ## What is new
 
-The second derivative of $\log\sigma_n$ is a weighted variance. This is standard, and it is the starting point of **fedja**'s 2021 MathOverflow answer. That answer reduces the problem to monotonicity in $n$ of a ratio of trapezoid sums. It then sketches a proof for large exponents through Fourier coefficients and a contour argument, but stops before the contour is built and does not treat $x\le0$. Our proof does not build on that answer.
+The second derivative of $\log\sigma_n$ is a weighted variance. This is standard, and it is the starting point of **fedja**'s 2021 MathOverflow answer. That answer reduces the problem to monotonicity in $n$ of a ratio of trapezoid sums. It then sketches a proof for large exponents through Fourier coefficients and a contour argument, but stops before the contour is built and does not treat $x\le0$. Our proof does not build on that answer. Our $E_N$ (below) is also equivalent to monotonicity of a ratio, but a different one: $E_N$ says that $\varphi(m)=\sqrt{\sigma_{m-1}}\,\log\frac{m}{m-1}\big/\bigl(\sqrt{\sigma_m}-\sqrt{\sigma_{m-2}}\bigr)$ does not decrease from $m=N-1$ to $m=N$. It involves only power sums and a single logarithm, not trapezoid sums of $z^x\log^2z$.
 
 Our proof is new in three ways.
 
@@ -134,9 +134,9 @@ The Lean proof needs only $D\ge0$. The same estimates give a positive margin, so
 
 The numbers in this section come from numerical exploration and a heuristic expansion; the formal proof does not use them. We measure the slack in $D\ge0$ by $D/((1+2S)A^2)$.
 
-- **Negative exponents are comfortable.** For $n$ up to 400 the relative slack is about $0.34$ at $x=-1$ and $0.13$–$0.22$ at $x=-0.5$.
+- **Negative exponents are comfortable.** For $n$ up to 400 the relative slack is about $0.34$ at $x=-1$ and $0.13$–$0.33$ at $x=-0.5$.
 - **Positive exponents are tight.** At every fixed $x$ from about $1.5$ upward, the slack decays like $n^{-2}$ ($n^2\cdot$slack is about $0.26$–$0.50$ at $x=2,2.5,3,5$). Near $x\approx n$ it decays like $n^{-1}$.
-- **$E_N$ is a near-exact balance.** With purely geometric weights, $E_N$ would fail by a term of order $1/N$, because $\log\frac{j+1}{j}>\log\frac{j+2}{j+1}$. It holds only because the actual weights $(k/N)^x$ deviate from a geometric sequence by a term of the same order. A heuristic first-order expansion suggests a relative margin of about $\nu\theta^2/12$, with $\nu=1/N$ and $\theta=x/N$. Numerically this is accurate for $\theta\le1$ and off by a constant factor elsewhere.
+- **$E_N$ is a near-exact balance.** With purely geometric weights, $E_N$ would fail by a term of order $1/N$, because $\log\frac{j+1}{j}>\log\frac{j+2}{j+1}$. It holds only because the actual weights $(k/N)^x$ deviate from a geometric sequence by a term of the same order. A heuristic first-order expansion suggests a relative margin of about $\nu(\theta-\nu)^2/12=\nu^3(x-1)^2/12$, with $\nu=1/N$ and $\theta=x/N$. At $x=2$ and $x=3$, for $N$ from 50 to 400, this matches the computed margin to within a few percent.
 
 So the bounds on $S$ must be exact to second order, and at moderate $N$ to third order. This is why the moderate-to-large exponents took the largest share of the work and of the file (see [Layout of `Proof.lean`](#layout-of-prooflean)).
 
@@ -184,8 +184,8 @@ The certificate data formats are not documented, the namespaces have generated n
 | Part | Line ranges | Approx. count |
 |---|---|---:|
 | Variance identity, reduction to `Fnf`, the two recursions | 1267–1648 | 380 |
-| $n=2,3$ for every $x$ | 15–59, 1649–2061 | 460 |
-| $0\le x\le2$ | 61–1266, 2062–2119 | 1,260 |
+| $n=2,3$ for every $x$ | 15–59, 1649–2093 | 490 |
+| $0\le x\le2$ | 61–1266, 2094–2119 | 1,230 |
 | $E$-route glue, bounds on $S$, $x\ge3N$, square-root-free form | 2120–2852, 3117–3342 | 960 |
 | $x\le-1$ | 2853–3116 | 265 |
 | $-1\le x\le0$ | 3343–3847, 4257–4887 | 1,135 |
@@ -207,25 +207,25 @@ The three $E_N$ rows (lines 5514–9322, about 3,800 lines, 40% of the file) cov
 
 ## How the proof was found
 
-**@muhuuh** chose the problem and made the strategic calls. Seven Claude agents worked on it in turn, each continuing from its predecessor's written log when its context filled up. On 6 December about a dozen helper agents filled separate exponent ranges in parallel. Times are UTC.
+**@muhuuh** chose the problem and made the strategic calls. Two Claude agents took first looks while triaging other problems. Five more then worked on it in turn, each taking over from its predecessor's written log once that agent's context window was full. On 6 December about a dozen helper agents worked in parallel on separate regions, designs, assembly, and compression. From first look to filed proof took about 32 hours. Times are UTC.
 
 | When | Step |
 |---|---|
-| 5 Dec, 15:00–17:05 | First look. fedja's answer covers only very large exponents. Numerics show the inequality holds but is tight, with a relative margin of order $1/n$. The problem is rewritten as monotonicity of a variance in the number of terms ([variance identity](#the-variance-identity)). |
+| 5 Dec, 15:00–17:05 | First look. fedja's answer covers only very large exponents. Numerics show the inequality holds but is tight: the relative margin shrinks like $1/n^2$ at fixed $x$, and like $1/n$ near $x\approx n$. The problem is rewritten as monotonicity of a variance in the number of terms ([variance identity](#the-variance-identity)). |
 | 5 Dec, 19:39 | One sub-case from the existing Left to Solve split of the problem ($n\ge1201$, $x\le-1$) proved and filed. |
 | 5 Dec, 20:15 | Decision by @muhuuh: stop filing sub-cases and aim for one complete proof. |
-| 5 Dec, 20:35–21:16 | First route: fourth-order Euler–Maclaurin bounds with Bernstein certificates prove the strip $0\le x\le1$ (`strip01`, compiled at 21:16). The same method gives $1\le x\le2$ (`stripF12`) overnight. The route cannot reach large $x$. The agent's own estimate for a complete proof in that session was about 5%. |
+| 5 Dec, 20:35–21:16 | First route: fourth-order Euler–Maclaurin bounds with Bernstein certificates prove the strip $0\le x\le1$ (`strip01`, compiled at 21:16). The same method gives $1\le x\le2$ (`stripF12`) overnight. The route cannot reach large $x$. The agent's own estimate for a complete proof in that session is about 5%. |
 | 5 Dec, 22:24 | Turning point: the [two recursions](#two-recursions-in-the-number-of-terms) reduce the theorem, at each fixed $x$, to $E_N$, one inequality among four consecutive power sums. |
-| 5 Dec, 22:43 – 6 Dec, 01:53 | $D_3$ and $D_4$ for every real $x$, which settles $n=2,3$. |
-| 6 Dec, 02:47 | $E_N$ is monotone in $S=\sigma_{N-1}/N^x$, so a single upper bound on $S$ suffices. For $x\ge3$ this replaces direct strips. |
-| 6 Dec, 03:00–04:54 | $x\ge3N$ (`econd_chi`) and $x\le-1$ (`G_neg`) compiled. Integrated draft: 4,867 lines, 816 s to compile. One certificate per short interval of $x$ is measured at about 150 s, far too slow for the 30-minute limit, so the square-root-free polynomial form of $E_N$ (`Pol`) is introduced. |
-| 6 Dec, 05:46–07:56 | Speed. The slow `nlinarith` chains in the strips are replaced by linear steps (816 s to 275 s). Kernel reflection checks large polynomial identities about 13 times faster than `ring`. |
-| 6 Dec, morning | The final file is laid out with six slots, one per remaining region, each with a fixed interface, so helpers can fill them in parallel. |
+| 5 Dec, 22:43 – 6 Dec, 01:53 | `D3_sum` and `D4_sum` for every real $x$, which settles $n=2,3$. |
+| 6 Dec, 02:47 | $E_N$ is monotone in $S=\sigma_{N-1}/N^x$, so a single upper bound on $S$ suffices. This opens a route for $x\ge3$ without direct strips; in the end, strips are still used for $3\le x\le10$ with $N\ge23$. |
+| 6 Dec, 03:00–04:54 | $x\ge3N$ (`econd_chi`) and $x\le-1$ (`G_neg`) compiled. Integrated draft: 4,867 lines, 816 s to compile. Each per-interval certificate takes about 150 s, and the roughly 110 needed would far exceed the 30-minute limit, so the square-root-free polynomial form of $E_N$ (`Pol`) is introduced. |
+| 6 Dec, 05:46–07:56 | Speed. The slow `nlinarith` chains in the strips are replaced by linear steps (816 s to 275 s for the draft at that stage; the final file takes about 9 to 14 minutes). Kernel reflection checks large polynomial identities about 13 times faster than `ring`. |
+| 6 Dec, morning | The final file is laid out with slots, one per remaining region, each with a fixed interface, so helpers can fill them in parallel. (The final file has six; the count changed during the day as routes were added and split.) |
 | 6 Dec, 13:13 | $-1<x<0$ (`slot_K`) and $2\le x\le3$ (`slot_23`) filled. |
 | 6 Dec, 14:02 | $3\le x\le10$ with $N\ge23$ (direct strips) filled. From here on, file size (about 75 KiB left under the 512 KiB cap) and checking time are the binding constraints. |
 | 6 Dec, 20:12 | $N\ge23$, $x^3\le40N^2$ (`region_b`) filled, with Kronecker-packed kernel checks. |
 | 6 Dec, 21:59 | Last region, $N\ge23$, $x^3\ge40N^2$ (`S_ug`, `econd_box`), filled after its helper was restarted. Packed integer arithmetic cut the slowest box check from a 900 s timeout to 3.8 s. File size 508 KiB. |
-| 6 Dec, 23:00 | The complete file passes the upstream checker locally in about 11 minutes. Filed by 23:15, CI passed at 23:24. |
+| 6 Dec, 23:00 | The complete file passes the checker locally in about 11 minutes, with a local fix for a Windows command-line limit in the axiom report. Filed at 23:15; CI, running the unmodified checker, passes at 23:24. |
 | 7 Dec, 09:51 | Merged upstream. |
 
 **Routes tried and set aside.**

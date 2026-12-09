@@ -22,7 +22,7 @@ The hashes are for the repository bytes with LF line endings. On Windows, compar
 
 ## Run the upstream checker
 
-You need Bash, with Git, Python 3, GNU coreutils (including `timeout`), and Elan on your `PATH`. On Windows, run the same commands in WSL. The commands below use the upstream directory layout and checker. The Mathlib cache requires several gigabytes of disk space. [Elan](https://github.com/leanprover/elan) · [Upstream verification guide](https://github.com/lefttosolve2/open-math-agents/blob/ecd663804e6821255d77df52102e548bbfb5ebed/VERIFY.md)
+You need Bash, plus Git, Python 3, GNU coreutils (including `timeout`), and Elan on your `PATH`. On Windows, run the same commands in WSL. The commands below use the upstream directory layout and checker. The Mathlib cache requires several gigabytes of disk space. [Elan](https://github.com/leanprover/elan) · [Upstream verification guide](https://github.com/lefttosolve2/open-math-agents/blob/ecd663804e6821255d77df52102e548bbfb5ebed/VERIFY.md)
 
 ```bash
 git clone --config core.autocrlf=false --filter=blob:none https://github.com/lefttosolve2/open-math-agents.git
