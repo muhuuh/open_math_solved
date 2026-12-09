@@ -10,28 +10,33 @@ Each folder is written and reviewed on its own before it is added here. The over
 <id>-<short-name>/
 ├── README.md       for mathematicians
 ├── ONE_PAGER.md    for a general audience
+├── VERIFY.md       how to reproduce the Lean check
+├── figures/        optional: figures, with the script that draws them
 └── lean/
     ├── Statement.lean   the formal statement from Left to Solve
     └── Proof.lean       our proof, byte-identical to the merged upstream file
 ```
 
-**README.md** has the same sections in every folder:
+**README.md** covers, in this order (see [mo-107534](mo-107534-log-convexity-of-power-sum-ratios/) for the first
+example):
 
-1. **The problem**: the question in words, and the exact Lean statement.
-2. **Background**: where the question comes from, who asked it, and what was known before.
-3. **Why it matters**: what the result is used for, and what it connects to.
-4. **How it was solved, in plain language**: the idea of the proof without formulas.
-5. **How it was solved, the Lean method**: a technical summary for mathematicians, covering the proof's
-   structure, its key lemmas (by name, so they can be found in the file) and what was built from scratch.
-6. **What it unlocks**: consequences, follow-up questions, and the kits from [`toolkit/`](../toolkit/) that it
-   created or used.
-7. **Facts**: tag (A–E), date, file size, compile time, axioms, and the SHA-256 hash matching the upstream file.
-8. **Links and credits**: the original question, the Left to Solve page, the merged pull request, the statement's
-   author, and the literature.
+1. **Title, lead and facts**: the result in one paragraph; tag (A–E), dates, file size, build time, axioms, the
+   SHA-256 hash matching the upstream file, and what is checked by Lean versus argued on paper.
+2. **Statement**: the question in words and the exact Lean statement.
+3. **What is new**: what was known before, and what this proof adds.
+4. **The proof**: a short outline, then the main steps with their key lemmas named and linked into the Lean file,
+   and where the difficulty lies.
+5. **Scope, consequences and open questions**: how the result relates to the original question or conjecture,
+   what follows from it, and what remains open.
+6. **Reusable pieces and layout**: lemmas and kits others can reuse (see [`toolkit/`](../toolkit/)), and a map of
+   the Lean file.
+7. **How the proof was found**: a dated chronicle of the main steps and the routes set aside.
+8. **Prior work, verification and credits**: earlier and related work, how to reproduce the check, the original
+   question, the Left to Solve page, the merged pull request, and credits.
 
 **ONE_PAGER.md** is about one page for a general reader: the question, why anyone cares, what was done
 and how in everyday words, and what it means.
 
 ## Published so far
 
-None yet. The first one in preparation is mo-107534.
+- [mo-107534 · Ratios of consecutive power sums are log-convex](mo-107534-log-convexity-of-power-sum-ratios/) (van de Lune–te Riele conjecture, 2005)
