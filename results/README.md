@@ -40,3 +40,4 @@ and how in everyday words, and what it means.
 ## Published so far
 
 - [mo-107534 · Ratios of consecutive power sums are log-convex](mo-107534-log-convexity-of-power-sum-ratios/) (van de Lune–te Riele conjecture, 2005)
+- [erdos-122 · Erdős's claimed τ case of Problem 122: the values n + τ(n) cluster](erdos-122-clusters-of-n-plus-tau-n/) (Erdős, 1997)
