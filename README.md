@@ -14,7 +14,7 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
 
 - **[Erdős 967 · Finite sums cannot vanish](results/erdos-967-finite/)** (13 Dec 2026).
   A proof for every finite set and a separate argument for 2, 3 and 5, prepared with OpenAI Codex.
-  Lean checked both deductions with Schanuel’s inequality as an explicit input.
+  Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
   [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md)
 
 ## Left to Solve collection

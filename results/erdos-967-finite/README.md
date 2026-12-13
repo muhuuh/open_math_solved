@@ -10,9 +10,9 @@ $$
 
 The main algebraic step is to eliminate one prime using a resultant. Reducing the resultant modulo that very prime proves it is nonzero. This works even for sets with many multiplicative relations, such as $\{2,4,8,12,18\}$.
 
-**Verification status.** This note gives a mathematical proof with a cited theorem. Lean 4.33.1 checked the [general deduction](lean/Proof.lean#L617) and an independent [three-prime deduction](lean/ThreePrimes967.lean#L433), each with an explicit transcendence bound as input. The two optional files importing OpenAI's Lean 4.34.1 module have not been checked end to end. These deductions are published here independently of Left to Solve. We make no priority claim.
+**Verification status.** Lean 4.34.1 checked both theorems end to end. We used [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/) of OpenAI’s proof of Schanuel’s theorem. The [check record](replay/checked.txt) lists the standard axioms used by both results. The [instructions](VERIFY.md) explain how to reproduce the checks. We publish these results independently of Left to Solve and make no priority claim.
 
-| Deduction | External input | Lean source | Local check on 12 December 2026 (UTC) |
+| Deduction | External input | Lean source | Deduction alone on Lean 4.33.1 |
 |---|---|---|---|
 | All finite sets | Schanuel in dimension twice the number of prime factors of the lcm, counted without multiplicity | [671 lines](lean/Proof.lean) | 42 seconds |
 | The set $\{2,3,5\}$ | Schanuel in dimension six | [459 lines](lean/ThreePrimes967.lean) | 36 seconds |

@@ -1,0 +1,12 @@
+name = "replay967"
+version = "0.1.0"
+defaultTargets = ["replay967"]
+
+[[lean_lib]]
+name = "LeanExport"
+globs = ["LeanExport.+"]
+
+[[lean_exe]]
+name = "replay967"
+root = "Main"
+supportInterpreter = false

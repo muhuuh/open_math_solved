@@ -34,4 +34,4 @@ The delicate point is that elimination can produce a useless equation like $0=0$
 
 ## What has Lean checked?
 
-Lean checked both deductions with the stated transcendence bound as an explicit input. The [verification notes](VERIFY.md) distinguish those checks from the separate task of building everything together with OpenAI's Lean library.
+Lean 4.34.1 checked both statements with OpenAI’s proof of Schanuel’s theorem supplied. Neither final statement assumes a transcendence bound. See the [verification notes](VERIFY.md) and [check record](replay/checked.txt).

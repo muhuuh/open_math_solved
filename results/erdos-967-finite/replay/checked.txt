@@ -1,0 +1,64 @@
+Erdős 967, finite variants. Lean 4.34.1 on Windows x64, 13 December 2026.
+OpenAI math 0a7d702ba75db81ba09de7600adeefcd637588c1
+Lean 5045d0056413266e57c625dcd7c365b10e377c52
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Schanuel.solution.ndjson SHA-256 b79c97f7d5e9717965b87f8d491e9661642ddad8f9949be8b7815ecffeb54556
+
+SHA-256 of generated files and the original source files
+106bf628e1dd9c1b3db79ea4964243e9d1df09b641c0937102921a2620f2c899  lean/Finite967.lean
+6b4e48eed6ace63195a6f676cff57509d81d16d479a69716932aa1998ec5260b  lean/FiniteFromOpenAI.lean
+106bf628e1dd9c1b3db79ea4964243e9d1df09b641c0937102921a2620f2c899  lean/Proof.lean
+acba21f3801b81260f92f3013d6b45b833406a0eaf577819f374bbae49683ea3  lean/Statement.lean
+e41ca7abfb8ea034a9068ed9dfd68b1302cffd762c480fd7abda5d9106e3a633  lean/ThreeFromOpenAI.lean
+6466e823ca5c05f2b0ec5b08316262cb7501a5d809db9428ca8d1e7cb215d9ab  lean/ThreePrimes967.lean
+3bf2c3605b01ffb43d8a26a7ef157da16287be38007dac13d809aff595cea225  modular/Base967.lean
+5f5133ae8aefd4ec4e8ac42c99879f12de30af587b64ca10467a2393cfd749de  modular/FiniteReplay.lean
+d66cbf0ccb2d6574ae9d42c5723cc9ebfd9e5c1b826e11cf16ec60b5d8119196  modular/Proof.lean
+2775ba2a9104d6dc8705e83f75b0b7cabde50e7317b65ca28173e3203eec4c5f  modular/Statement.lean
+28ca94cae470dd700f6f6116ef7e1a4abfe84f523d50975d908735815a380dd9  modular/ThreePrimes967.lean
+01cd676561dc17783a888d3c5bdf87729c7697b30baa79b5193c8708157fb275  modular/ThreeReplay.lean
+8eb8e7cc0b804d9138e0e5dc60d70218fe1bb25f547a8e807881e6f5085f0a59  replay/Main.lean
+3c994d3bf1f9f965bab27f4cb0da926f16ed0ba0f03f638842e439370bcd3e95  replay/LeanExport/Parse.lean
+
+Kernel replay by group, with SHA-256 of the input NDJSON
+group  declarations  expression records  SHA-256
+  1          493              120987       0a47b4300091c62cd164c3a40bb5b6e989d96e2a6fb0900e4a93a2e27a8f8be7
+  2         4874             1450691       8f08a9ece36d624953c0eaf8f3dc0392249ee73f1bd11f900aa96aee7c856aa8
+  3         7300             1450231       5c464a900acb2a7f2d117a7b5e46df4cd05e497fcb7ad50c0994a8e51e4da6f4
+  4         4654             1450209       626c9c7e50a44d675941a9712eac037b12d8d37c0bd26db3d5a2e050d5242345
+  5         6850             1450770       bf120c6e84054eb9661cbe5f5f75bb50a9d870930e7e850df2651fa700fd63cf
+  6         4055             1454826       c3d60590f9ced257aad84eb92f217f2a4c7a2ec924ae37bb37ee5294978b3beb
+  7         3262             1450131       ef388edab15a6d33c874c00700ee8f106ded0ec2fbeb8ea56f120aec43639455
+  8         5987             1450446       067563580f8c0e3030d46af5c9b180d20947b79b0f7eda1e8a947cb6285ec9fd
+  9         3402             1452018       52167688f2fc1443ff8535615858f008b705661d03c5dc58023d54c5e332f0a9
+ 10         4052             1450265       f59746fdd71b6285ac32030bcc0323e07992680c5be9180a7ccea3db5bfd2eee
+ 11         4441             1450171       6f52631a72b155ee55cf7c56b7afa1bdfa993ba56a2673ad6084141a07fd7238
+ 12         3974             1450207       224af8cae4dc1c2422baa445caece5ca09f0313f140c9d6687f5e5fec6f426c6
+ 13         4076             1452140       58ae97bbfedf1a83108f64c58388db442b456e8dc464397bef51ed145747dc1e
+ 14         5549             1452095       38db744603fcdf4586eb16a55fa201cdecd6192941a293db230f74a172c49428
+ 15         5567             1450007       33089855927fec6e67757c850ac201a9a484872158030cf374ff54c8099c1510
+ 16         6036             1451480       3c41aba943accc7ffc150c34503faff331828cb82f24a2a98e56386607975808
+ 17         4671             1450001       900bbd039b6ee2562f221de0a0fc21f6408550cccef8058433442130f1a968c2
+ 18         4497             1450003       79ad38d9b6a9ea7f4adca3f1bbfe15abe180beab870672ee95e65f9f0f073a40
+ 19         4325             1450136       90770a60d47e4b2ea23bba344bbb5ae4d82c2645c5624c2c684f44468abccfe2
+ 20         5326             1452090       b4f0fb46e40ce0555f985d070ff46ca7c1f4415fa868ee1469a2081ac4148f6a
+ 21         4222             1450059       978ae96957e86ae45faa7507f4df72385616717f070d2e58c9f88430bfb21ef4
+ 22         4388             1450025       81e0269b0b486d338417f52d0ba62f18b3355bde387ebfc7f9507abd5d4bdbef
+ 23         1683              771060       4a5c0ee8736f3d9af0dbe4fa489dc2d01f4cfe4bed18cf6a3688b266324e74de
+Total checked declarations added to the import environment: 103684.
+
+Proof.lean
+'Arith967.all_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ThreePrimes967.lean
+'Rank967.independent_summands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank967.three_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FiniteReplay.lean
+'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosIngham967.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ThreeReplay.lean
+'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosIngham967.two_three_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+

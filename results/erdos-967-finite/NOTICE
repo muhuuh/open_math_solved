@@ -18,3 +18,11 @@ The two optional integration files reference OpenAI's Schanuel theorem at
 https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
 The OpenAI proof source is maintained separately. See README.md for further
 mathematical antecedents, acknowledgments and the precise use of this theorem.
+
+The end-to-end checks use Andrew Sutherland’s export of the Lean proof at
+https://math.mit.edu/~drew/schanuel/
+The reproduction script reads a separately supplied copy of LeanExport/Parse.lean
+from Lean FRO, by Henrik Böving, copyright 2025 Lean FRO, LLC, Apache 2.0.
+It adds a readNameIndex function. The parser and the OpenAI proof data remain
+external to this repository.
+https://github.com/leanprover/lean4/blob/v4.36.0/src/LeanExport/Parse.lean
