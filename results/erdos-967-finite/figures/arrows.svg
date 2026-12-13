@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="336" viewBox="0 0 1060 336" role="img" aria-labelledby="title desc">
+<title id="title">Four arrows at t = 13.87</title>
+<desc id="desc">The unit arrow points right. The arrows for 5, 2 and 3 return close to the start, leaving a gap of about 0.0241 units.</desc>
+<rect width="1060" height="336" fill="#fafaf7" rx="18"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#142e44">
+<path d="M 80.000,244.000 L 966.000,244.000" stroke="#142e44" stroke-linecap="round" stroke-width="6"/>
+<polygon points="980.000,244.000 960.000,253.000 960.000,235.000" fill="#142e44"/>
+<text x="530" y="278" text-anchor="middle" fill="#142e44" font-size="24" font-weight="600">1</text>
+<path d="M 980.000,244.000 L 823.052,189.933" stroke="#86500e" stroke-linecap="round" stroke-width="6"/>
+<polygon points="809.815,185.373 831.656,183.378 825.793,200.397" fill="#86500e"/>
+<text x="914" y="192" text-anchor="middle" fill="#86500e" font-size="24" font-weight="600">1/5</text>
+<path d="M 809.815,185.373 L 381.593,103.385" stroke="#126e66" stroke-linecap="round" stroke-width="6"/>
+<polygon points="367.843,100.752 389.179,95.674 385.794,113.353" fill="#126e66"/>
+<text x="596" y="116" text-anchor="middle" fill="#126e66" font-size="24" font-weight="600">1/2</text>
+<path d="M 367.843,100.752 L 112.882,230.331" stroke="#4056ab" stroke-linecap="round" stroke-width="6"/>
+<polygon points="100.401,236.675 114.153,219.590 122.308,235.636" fill="#4056ab"/>
+<text x="210" y="146" text-anchor="middle" fill="#4056ab" font-size="24" font-weight="600">1/3</text>
+<text x="941" y="47" text-anchor="middle" fill="#142e44" font-size="22" font-weight="600">t = 13.87</text>
+<path d="M 80.000,244.000 L 100.401,236.675" stroke="#b12d42" stroke-width="4" stroke-dasharray="4 3"/>
+<circle cx="80" cy="244" r="6" fill="#142e44"/>
+<circle cx="100.401" cy="236.675" r="5" fill="#b12d42"/>
+<path d="M 90 255 L 90 277 L 108 292" fill="none" stroke="#b12d42" stroke-width="2"/>
+<text x="193" y="302" text-anchor="middle" fill="#a02337" font-size="23" font-weight="600">gap ≈ 0.0241</text>
+</g>
+</svg>
