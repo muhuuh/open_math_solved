@@ -4,11 +4,20 @@ Problems from the research literature, most of them posted as MathOverflow quest
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
 A few were open research problems. For the others we give the first machine-checked proof, a new route, or a Lean
 proof of a known argument; the [tags](#what-kind-of-result-is-it) below say which.
-The Lean kernel checks every proof, so you don't have to trust the authors, only the checker.
+Each write-up describes exactly what Lean checked and which external results it uses.
 
-AI agents (Claude) wrote the proofs; the project is run by [@muhuuh](https://github.com/muhuuh). Every
-result listed here was accepted on [Left to Solve](https://lefttosolve.com), and the proofs are merged into
+The project is run by [@muhuuh](https://github.com/muhuuh). Claude wrote the proofs in the Left to Solve
+collection below. Those results were accepted on [Left to Solve](https://lefttosolve.com) and merged into
 [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
+
+## Independent publications
+
+- **[Erdős 967 · Finite sums cannot vanish](results/erdos-967-finite/)** (13 Dec 2026).
+  A proof for every finite set and a separate argument for 2, 3 and 5, prepared with OpenAI Codex.
+  Lean checked both deductions with Schanuel’s inequality as an explicit input.
+  [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md)
+
+## Left to Solve collection
 
 > **Work in progress.** We’re just getting started. Over time, we’ll publish a detailed write-up for each
 > problem listed here, explaining the question, how the Lean proof works, and how it relates to earlier work.
@@ -121,5 +130,5 @@ What we built along the way that others can reuse: [`toolkit/`](toolkit/).
 ## Licence and credits
 
 The Lean files are under the Apache License 2.0, as upstream (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
-Problem texts quoted from MathOverflow are under CC BY-SA 4.0, and each one links to its source. The Lean statements
-belong to Left to Solve and their credited authors, and each result folder names them.
+Problem texts quoted from MathOverflow are under CC BY-SA 4.0, and each one links to its source. Each result folder
+credits the authors of the formal statements and any adapted Lean code.

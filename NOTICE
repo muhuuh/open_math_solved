@@ -1,13 +1,17 @@
 Open math, solved and machine-checked
 https://github.com/muhuuh/open_math_solved
 
-The Lean proofs in results/*/lean/ are copies of files merged into
+The Lean proofs in the Left to Solve collection are copies of files merged into
 https://github.com/lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com),
 Copyright 2026 Guillaume Baud and the Left to Solve contributors, licensed under the
 Apache License 2.0. Each proof stays credited to the GitHub account named in its header.
 
-Formal statements (results/*/lean/Statement.lean) come from the same repository and keep
+Formal statements for that collection come from the same repository and keep
 the credit lines of their authors.
+
+The independent publication in results/erdos-967-finite/ includes our Lean deductions,
+adapted helper lemmas and statements from Formal Conjectures. See that folder's NOTICE
+for attribution and the separate OpenAI theorem used in the mathematical proof.
 
 Problem texts quoted from MathOverflow are licensed CC BY-SA 4.0; each one links to its source.
 

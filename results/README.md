@@ -4,7 +4,7 @@ One folder per result, named `<id>-<short-name>`, for example `mo-107534-log-con
 Each folder is written and reviewed on its own before it is added here. The overview table in the
 [main README](../README.md) lists every planned result.
 
-## What every result folder contains
+## Folder layout
 
 ```
 <id>-<short-name>/
@@ -13,9 +13,13 @@ Each folder is written and reviewed on its own before it is added here. The over
 ├── VERIFY.md       how to reproduce the Lean check
 ├── figures/        optional: figures, with the script that draws them
 └── lean/
-    ├── Statement.lean   the formal statement from Left to Solve
-    └── Proof.lean       our proof, byte-identical to the merged upstream file
+    ├── Statement.lean   the formal statement
+    └── Proof.lean       our Lean proof or deduction
 ```
+
+For the Left to Solve collection, `Proof.lean` is byte-identical to the merged file. Independent
+publications identify any external input and document the scope of each check in `VERIFY.md`.
+A result can include additional Lean files for separate arguments.
 
 **README.md** covers, in this order (see [mo-107534](mo-107534-log-convexity-of-power-sum-ratios/) for the first
 example):
@@ -37,7 +41,11 @@ example):
 **ONE_PAGER.md** is about one page for a general reader: the question, why anyone cares, what was done
 and how in everyday words, and what it means.
 
-## Published so far
+## Independent publications
+
+- [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/) (general finite case and the three-prime case, both using Schanuel’s theorem)
+
+## Published from Left to Solve
 
 - [mo-107534 · Ratios of consecutive power sums are log-convex](mo-107534-log-convexity-of-power-sum-ratios/) (van de Lune–te Riele conjecture, 2005)
 - [erdos-122 · Erdős's claimed τ case of Problem 122: the values n + τ(n) cluster](erdos-122-clusters-of-n-plus-tau-n/) (Erdős, 1997)

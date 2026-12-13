@@ -1,0 +1,20 @@
+Finite sums in Erdős problem 967
+Copyright 2026 muhuuh. Prepared with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See the repository LICENSE.
+
+lean/Statement.lean adapts the two finite propositions in Formal Conjectures.
+Copyright 2026 The Formal Conjectures Authors. Apache License, Version 2.0.
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/967.lean
+
+lean/Proof.lean and lean/ThreePrimes967.lean incorporate and adapt helper lemmas
+from https://github.com/lefttosolve2/open-math-agents via the Left to Solve wiki.
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+Apache License, Version 2.0. Each file retains source links and line references.
+The dimension arguments draw on LordMike's finite R1 and FaizalAzman's finite R2.
+The prime logarithm lemmas draw on the work credited in the colossally abundant
+number proof by senamakel, including Sky (ChironTheCentaur) and Carlo Perassi.
+
+The two optional integration files reference OpenAI's Schanuel theorem at
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+The OpenAI proof source is maintained separately. See README.md for further
+mathematical antecedents, acknowledgments and the precise use of this theorem.
