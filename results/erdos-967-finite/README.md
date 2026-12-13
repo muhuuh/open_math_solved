@@ -12,10 +12,12 @@ The main algebraic step is to eliminate one prime using a resultant. Reducing th
 
 **Verification status.** Lean 4.34.1 checked both theorems end to end. We used [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/) of OpenAI’s proof of Schanuel’s theorem. The [check record](replay/checked.txt) lists the standard axioms used by both results. The [instructions](VERIFY.md) explain how to reproduce the checks. We publish these results independently of Left to Solve and make no priority claim.
 
-| Deduction | External input | Lean source | Deduction alone on Lean 4.33.1 |
+Lean checked the proof of Schanuel’s theorem and applied it in each case. Neither final theorem assumes Schanuel’s theorem as a hypothesis. Both use only the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+
+| Case | End-to-end check on Lean 4.34.1 | Use of Schanuel’s theorem | Deduction alone on Lean 4.33.1 |
 |---|---|---|---|
-| All finite sets | Schanuel in dimension twice the number of prime factors of the lcm, counted without multiplicity | [671 lines](lean/Proof.lean) | 42 seconds |
-| The set $\{2,3,5\}$ | Schanuel in dimension six | [459 lines](lean/ThreePrimes967.lean) | 36 seconds |
+| All finite sets | [Verified · `finite`](replay/FiniteReplay.lean) | Dimension twice the number of distinct prime factors of the lcm | [42 seconds](lean/Proof.lean#L617) |
+| The set $\{2,3,5\}$ | [Verified · `two_three_five`](replay/ThreeReplay.lean) | Dimension six | [36 seconds](lean/ThreePrimes967.lean#L433) |
 
 The [two formal statements](lean/Statement.lean) record the exact quantifiers. [Verification notes](VERIFY.md) give the file hashes, axiom reports and commands.
 

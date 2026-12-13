@@ -43,7 +43,7 @@ and how in everyday words, and what it means.
 
 ## Independent publications
 
-- [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/) (general finite case and the three-prime case, both using Schanuel’s theorem)
+- [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/). Lean 4.34.1 [checked both proofs end to end](erdos-967-finite/VERIFY.md), for all finite sets and separately for $\{2,3,5\}$.
 
 ## Published from Left to Solve
 
