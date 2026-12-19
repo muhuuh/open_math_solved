@@ -1,5 +1,7 @@
 # Open math, solved and machine-checked
 
+**Erdős problems in Lean 4** · [Erdős 967 — finite Erdős–Ingham sums](results/erdos-967-finite/) · [Erdős 122 — clustering for the τ and ω cases](results/erdos-122-clusters-of-n-plus-tau-n/)
+
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
 A few were open research problems. For the others we give the first machine-checked proof, a new route, or a Lean
@@ -12,10 +14,11 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
 
 ## Independent publications
 
-- **[Erdős 967 · Finite sums cannot vanish](results/erdos-967-finite/)** (13 Dec 2026).
-  A proof for every finite set and a separate argument for 2, 3 and 5, prepared with OpenAI Codex.
+- **[Erdős Problem 967 · Nonvanishing of finite Erdős–Ingham sums](results/erdos-967-finite/)** (13 Dec 2026).
+  Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex, proved nonvanishing for every finite set of integers greater than one and gave a separate argument for 2, 3 and 5.
+  These answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
   Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
-  [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md)
+  [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md) · [Original 13 December verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b)
 
 ## Left to Solve collection
 

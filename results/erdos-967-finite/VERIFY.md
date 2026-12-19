@@ -6,7 +6,7 @@
 
 | Goal | Start here | What it establishes |
 |---|---|---|
-| Inspect the existing results | [Final axiom reports](replay/checked.txt#L57-L63) and [file hashes](replay/checked.txt#L7-L19) | Identifies the recorded run and the exact files used |
+| Inspect the existing results | [Final axiom reports](replay/checked.txt#L57-L63) and [file hashes](replay/checked.txt#L7-L21) | Identifies the recorded run and the exact files used |
 | Verify both complete theorems | [End-to-end instructions](#reproduce-the-end-to-end-checks) · Lean 4.34.1 | Checks the exported proof of Schanuel’s theorem and applies it in both cases |
 | Check only the arguments that use Schanuel’s theorem | [Shorter instructions](#reproduce-just-the-two-deductions-on-lean-4331) · Lean 4.33.1 | Checks both implications with the transcendence bound given as an input |
 
@@ -50,7 +50,7 @@ lake exe cache get
 lake env python "$result/replay/verify.py" "$tmp/run" "$tmp/solution.ndjson.zst" "$tmp/Parse.lean"
 ```
 
-Look for these reports in `run/modular/FiniteReplay.log` and `run/modular/ThreeReplay.log`. The script checks the axiom lists and exits on a failed check.
+Look for these reports in `$tmp/run/modular/FiniteReplay.log` and `$tmp/run/modular/ThreeReplay.log`. The script checks the axiom lists and exits on a failed check.
 
 ```text
 'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
