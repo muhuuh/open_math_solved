@@ -2,6 +2,8 @@
 
 **Published 13 December 2026** by Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex. [Original verification](https://github.com/muhuuh/open_math_solved/tree/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite) · [Announcement](https://x.com/aranimontes/status/2132113244156244167)
 
+[Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [Publication history and citation](https://github.com/muhuuh/erdos-967-lean/blob/main/HISTORY.md)
+
 The finite theorem and the separate proof for 2, 3 and 5 answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
 
 For every finite set $A$ of integers greater than one and every real $t$, the following sum is nonzero.
