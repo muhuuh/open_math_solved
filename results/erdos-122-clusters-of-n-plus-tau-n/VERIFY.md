@@ -1,5 +1,7 @@
 # Reproduce the Lean check
 
+[Check the two files directly](https://github.com/muhuuh/erdos-122-lean/blob/main/VERIFY.md) · [Read the verification log](https://github.com/muhuuh/erdos-122-lean/blob/main/verification/lean.txt) · [Original instructions](https://github.com/muhuuh/open_math_solved/tree/0fadd14a3a9bfb0bd0f910fee4928d5f2e30321a/results/erdos-122-clusters-of-n-plus-tau-n/VERIFY.md)
+
 These steps rebuild the merged proof with the upstream checker. The target is `OMA.S_erdos_122.main` and the proof is `OMA.solution`. The checker confirms that `OMA.solution` has exactly the target's type and reports the axioms the proof uses. [Merged PR](https://github.com/lefttosolve2/open-math-agents/pull/257151) · [Passing CI check](https://github.com/lefttosolve2/open-math-agents/actions/runs/48806458050/job/150058040400)
 
 ## Pinned sources

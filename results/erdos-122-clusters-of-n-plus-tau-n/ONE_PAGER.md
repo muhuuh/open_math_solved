@@ -1,4 +1,6 @@
-# A claim Erdős left unproved: numbers plus their divisor counts pile up
+# Why numbers plus their divisor counts pile up
+
+[Watch seven numbers reach 318](https://github.com/muhuuh/erdos-122-lean) · [Compare both rules](https://github.com/muhuuh/erdos-122-lean/blob/main/ONE_PAGER.md) · [Original version](https://github.com/muhuuh/open_math_solved/tree/0fadd14a3a9bfb0bd0f910fee4928d5f2e30321a/results/erdos-122-clusters-of-n-plus-tau-n/ONE_PAGER.md)
 
 **Theorem (Erdős's claimed τ case of Problem 122).** Write $\tau(n)$ for the number of divisors of $n$. Choose any factor, say 100. Then, arbitrarily far out on the number line, there are stretches that receive more than 100 times as many of the numbers $n+\tau(n)$ as they contain whole numbers. These stretches are wider than the typical number of divisors at that size, by as large a factor as you like.
 
@@ -49,9 +51,9 @@ The proof reuses Lean libraries that other contributors to Left to Solve had bui
 
 ## What this does and does not settle
 
-Erdős's 1997 remark concerns two functions, $\omega(n)$ and $\tau(n)$. Lean now checks a proof of both cases, and as far as we know the divisor case had no proof before. The erdosproblems.com catalog lists the remark as Problem 122, but it asks a broader question: *which* functions have a related property. This proof does not answer that question. Erdős also guessed that the property fails for Euler's totient function $\varphi(n)$ and the sum of divisors $\sigma(n)$, and that guess remains open.
+Erdős's 1997 remark concerns two functions, $\omega(n)$ and $\tau(n)$. Lean checks a precise reading of both cases. The distinct prime case follows from a published theorem. The erdosproblems.com catalog lists the remark as Problem 122, but it asks a broader question: *which* functions have a related property. This proof does not answer that question. Erdős also guessed that the property fails for Euler's totient function $\varphi(n)$ and the sum of divisors $\sigma(n)$, and that guess remains open.
 
-As far as we know, the divisor-case argument is new, and no human specialist has checked it or that claim. Lean has checked the proof itself. A specialist review would still add two things: a check that the formal statement captures what Erdős meant, and a check of the literature.
+We have not found a published proof of the divisor case at the stated scale. Questions of historical interpretation and priority still warrant specialist review. [Sources and credit](https://github.com/muhuuh/erdos-122-lean/blob/main/HISTORY.md)
 
 ## Credits
 
