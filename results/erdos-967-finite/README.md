@@ -4,6 +4,8 @@
 
 [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [Publication history and citation](https://github.com/muhuuh/erdos-967-lean/blob/main/HISTORY.md)
 
+**Original proof archive** · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) preserves the 13 December 2026 edition, including both Lean proofs and their verification logs.
+
 The finite theorem and the separate proof for 2, 3 and 5 answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
 
 For every finite set $A$ of integers greater than one and every real $t$, the following sum is nonzero.

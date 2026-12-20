@@ -18,7 +18,7 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
   Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex, proved nonvanishing for every finite set of integers greater than one and gave a separate argument for 2, 3 and 5.
   These answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
   Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
-  [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) ·
+  [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) ·
   [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md) · [Original 13 December verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b)
 
 ## Left to Solve collection
