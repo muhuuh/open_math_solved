@@ -1,6 +1,6 @@
 # Finite sums cannot vanish in the Erdős–Ingham problem (Erdős 967)
 
-**Published 13 December 2026** by Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex. [Original verification](https://github.com/muhuuh/open_math_solved/tree/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite) · [Announcement](https://x.com/aranimontes/status/2132113244156244167)
+**Published 13 December 2026** by [@muhuuh](https://github.com/muhuuh), with OpenAI Codex. [Original verification](https://github.com/muhuuh/open_math_solved/tree/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite)
 
 [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [Publication history and citation](https://github.com/muhuuh/erdos-967-lean/blob/main/HISTORY.md)
 

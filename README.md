@@ -1,6 +1,6 @@
 # Open math, solved and machine-checked
 
-**Erdős problems in Lean 4** · [Erdős 967 — finite Erdős–Ingham sums](results/erdos-967-finite/) · [Erdős 122 — clustering for the τ and ω cases](results/erdos-122-clusters-of-n-plus-tau-n/)
+**Erdős problems in Lean 4** · [Erdős 967 · finite Erdős–Ingham sums](results/erdos-967-finite/) · [Erdős 122 · clustering for the τ and ω cases](results/erdos-122-clusters-of-n-plus-tau-n/)
 
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
@@ -15,7 +15,7 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
 ## Independent publications
 
 - **[Erdős Problem 967 · Nonvanishing of finite Erdős–Ingham sums](results/erdos-967-finite/)** (13 Dec 2026).
-  Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex, proved nonvanishing for every finite set of integers greater than one and gave a separate argument for 2, 3 and 5.
+  [@muhuuh](https://github.com/muhuuh), with OpenAI Codex, proved nonvanishing for every finite set of integers greater than one and gave a separate argument for 2, 3 and 5.
   These answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
   Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
   [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) ·
