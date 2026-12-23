@@ -53,7 +53,7 @@ Lists of two and three numbers are handled with explicit inequalities. For longe
 
 ## What is still open
 
-The question as asked on MathOverflow is now fully answered: Lean checks that the growth factor always strictly grows, which is how the 2005 report states the conjecture. The report also lists a slightly stronger form: that the curvature behind the pattern is strictly positive at every single exponent. A curve can bend upward everywhere and still be momentarily flat at one point, so this does not follow automatically. A separate pen-and-paper step, building on the Lean estimates, proves it for lists of at least four numbers at exponents of $-1$ or below. The rest of the stronger form, and the report's second conjecture about three consecutive sums, remain open. [Open questions in the technical write-up](README.md#open-questions)
+The question as asked on MathOverflow is now fully answered: Lean checks that the growth factor always strictly grows, which is how the 2005 report states the conjecture. The report also lists a slightly stronger form: that the curvature behind the pattern is strictly positive at every single exponent. A curve can bend upward everywhere and still be momentarily flat at one point, so this does not follow automatically. A separate pen-and-paper step, building on the Lean estimates, proves it for lists of at least four numbers at exponents of $-1$ or below. The rest of the stronger form remains open. The report's second conjecture, about three consecutive sums, is false for every list ([proof checked by Lean](https://github.com/muhuuh/power-sum-ratios-lean/blob/main/PROOF.md#the-second-conjecture-is-false)). [Open questions in the technical write-up](README.md#open-questions)
 
 ## Credits
 
