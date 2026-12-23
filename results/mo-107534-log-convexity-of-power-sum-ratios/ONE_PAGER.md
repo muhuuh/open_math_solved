@@ -1,12 +1,14 @@
-# Ratios of consecutive power sums are log-convex, as van de Lune and te Riele conjectured in 2005
+# Ratios of consecutive power sums are strictly log-convex, as van de Lune and te Riele conjectured in 2005
+
+[Watch the averages rise](https://github.com/muhuuh/power-sum-ratios-lean) · [Follow one example by hand](https://github.com/muhuuh/power-sum-ratios-lean/blob/main/ONE_PAGER.md)
 
 **Theorem.** For every whole number $n\ge 2$ and every real exponent $x$, the ratio
 
 $$Q_n(x)=\frac{1^x+2^x+\cdots+(n+1)^x}{1^x+2^x+\cdots+n^x}$$
 
-is log-convex in $x$: when $x$ goes up in equal steps, the factor by which the ratio grows never gets smaller.
+is strictly log-convex in $x$: when $x$ goes up in equal steps, the factor by which the ratio grows gets larger every time.
 
-Jan van de Lune and Herman te Riele conjectured this in a 2005 report. The question was later asked on MathOverflow, the question-and-answer site for research mathematicians, and stayed open there. It is easy to test on examples but hard to prove, because it holds by a very thin margin. In December 2026, AI agents (Claude) run by **@muhuuh** proved it. The proof is about 9,500 lines of code for the Lean proof assistant, which checked every step.[^lean] [Original question](https://mathoverflow.net/questions/107534/is-q-nx-sigma-n1x-sigma-nx-logarithmically-convex-on-mathbfr) · [Technical write-up](README.md)
+Jan van de Lune and Herman te Riele conjectured this in a 2005 report. In 2010 van de Lune and Juan Arias de Reyna [reported it](https://arxiv.org/abs/1004.0469) for lists of up to ten numbers and repeated the conjecture for all others. The question was later asked on MathOverflow, the question-and-answer site for research mathematicians, and stayed open there. It is easy to test on examples but hard to prove, because it holds by a very thin margin. In December 2026, AI agents (Claude) run by **@muhuuh** proved it. The proof is about 9,500 lines of code for the Lean proof assistant, which checked every step.[^lean] [Original question](https://mathoverflow.net/questions/107534/is-q-nx-sigma-n1x-sigma-nx-logarithmically-convex-on-mathbfr) · [Technical write-up](README.md)
 
 ## The pattern
 
@@ -18,11 +20,11 @@ Pick an exponent $x$ and add up the $x$-th powers of the first few whole numbers
 | 1 | 3 | 6 | $2$ | $\times 4/3\ (\approx 1.33)$ |
 | 2 | 5 | 14 | $14/5$ | $\times 7/5\ (=1.4)$ |
 
-Raising the exponent from 0 to 1 multiplies the ratio by $4/3\approx1.33$. Raising it from 1 to 2 multiplies it by $7/5=1.4$, which is larger. **Each step multiplies the ratio by at least as large a factor as the step before.** Mathematicians call this *log-convexity*. The theorem says the pattern never fails. Lean checks that each factor is at least as large as the one before, and a short pen-and-paper argument, not checked in Lean, shows that it is always strictly larger. The pattern holds for every list $1,2,\ldots,n$ of at least two numbers, from any starting exponent (including negative and fractional ones), and for any fixed step: 1, 0.1, or anything else.
+Raising the exponent from 0 to 1 multiplies the ratio by $4/3\approx1.33$. Raising it from 1 to 2 multiplies it by $7/5=1.4$, which is larger. **Each step multiplies the ratio by a larger factor than the step before.** Mathematicians call this *strict log-convexity*. The theorem says the pattern never fails, and Lean has checked it. The pattern holds for every list $1,2,\ldots,n$ of at least two numbers, from any starting exponent (including negative and fractional ones), and for any fixed step: 1, 0.1, or anything else.
 
 ## Why it matters
 
-**Averages.** Add 3 to the list 1, 2. The ordinary average rises from 1.5 to 2, an increase of about 33%. The root-mean-square, which squares the numbers, averages them, and takes the square root, rises by about 37%. Both are *power means*: raise each number to a power $p$ (an exponent, as above), average, and take the $p$-th root. By a short pen-and-paper argument, the theorem implies that for every list, the percentage increase from adding the next whole number grows with $p$. In plain terms, the more an average favors large values, the more one new, larger value pulls it up. That may sound obvious, but it is not: a similar-sounding statement about spread is false, as the next section shows. The same argument settles a conjecture of H. Alzer and A. A. Jagers about these averages, which the 2005 report connects to this problem.
+**Averages.** Add 3 to the list 1, 2. The ordinary average rises from 1.5 to 2, an increase of about 33%. The root-mean-square, which squares the numbers, averages them, and takes the square root, rises by about 37%. Both are *power means*: raise each number to a power $p$ (an exponent, as above), average, and take the $p$-th root. The theorem implies, and Lean has checked this step too, that for every list, the percentage increase from adding the next whole number grows with $p$. In plain terms, the more an average favors large values, the more one new, larger value pulls it up. That may sound obvious, but it is not: a similar-sounding statement about spread is false, as the next section shows. H. Alzer and A. A. Jagers had posed this as a problem, and the 2005 report connects their question to this problem. For powers $p$ up to 1 it was already known: G. Bennett and P. Gao each proved it in 2007. For larger powers Bennett left it as an open question, and a [2020 paper](https://files.ele-math.com/articles/mia-23-105.pdf) still lists it as unsolved. The theorem answers it.
 
 ![Curves for three lists showing that the percentage increase of the power mean, when the next whole number is added, rises steadily with the exponent p. For the list 1, 2 it is 33% at p = 1 and 37% at p = 2.](figures/power-mean-growth.svg)
 
@@ -51,7 +53,7 @@ Lists of two and three numbers are handled with explicit inequalities. For longe
 
 ## What is still open
 
-The question as asked on MathOverflow is now fully answered: Lean checks that the growth factor never gets smaller. A short pen-and-paper argument, not checked in Lean, shows that it always strictly grows, which is how the 2005 report states the conjecture. The report also lists a slightly stronger form: that the curvature behind the pattern is strictly positive at every single exponent. A curve can bend upward everywhere and still be momentarily flat at one point, so this does not follow automatically. A separate pen-and-paper step, building on the Lean estimates, proves it for lists of at least four numbers at exponents of $-1$ or below. The rest of the stronger form, and the report's second conjecture about three consecutive sums, remain open. [Open questions in the technical write-up](README.md#open-questions)
+The question as asked on MathOverflow is now fully answered: Lean checks that the growth factor always strictly grows, which is how the 2005 report states the conjecture. The report also lists a slightly stronger form: that the curvature behind the pattern is strictly positive at every single exponent. A curve can bend upward everywhere and still be momentarily flat at one point, so this does not follow automatically. A separate pen-and-paper step, building on the Lean estimates, proves it for lists of at least four numbers at exponents of $-1$ or below. The rest of the stronger form, and the report's second conjecture about three consecutive sums, remain open. [Open questions in the technical write-up](README.md#open-questions)
 
 ## Credits
 

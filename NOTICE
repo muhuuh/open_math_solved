@@ -6,6 +6,9 @@ https://github.com/lefttosolve2/open-math-agents (Left to Solve, https://lefttos
 Copyright 2026 Guillaume Baud and the Left to Solve contributors, licensed under the
 Apache License 2.0. Each proof stays credited to the GitHub account named in its header.
 
+The file results/mo-107534-log-convexity-of-power-sum-ratios/lean/Strict.lean is not
+part of that repository. Copyright 2026 muhuuh, licensed under the Apache License 2.0.
+
 Formal statements for that collection come from the same repository and keep
 the credit lines of their authors.
 
