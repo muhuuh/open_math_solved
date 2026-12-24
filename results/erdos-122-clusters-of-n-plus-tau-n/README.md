@@ -165,7 +165,7 @@ The namespaces have generated names (`E122Omega`, `WE14Tau`, `E122H4`, and `WE14
 
 **Routes tried and set aside**
 
-- *A fixed CRT design with a local law for $\tau$.* Out of reach; see [Where the difficulty lies](#where-the-difficulty-lies).
+- *A fixed CRT design with a local law for* $`\tau`$*.* Out of reach; see [Where the difficulty lies](#where-the-difficulty-lies).
 - *A fixed design with Gallagher's prime number theorem.* It needs zero-density estimates, which are not available in Lean.
 - *A disproof.* The random model and the $\omega$ case both point to the claim being true.
 

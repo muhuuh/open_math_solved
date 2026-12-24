@@ -76,7 +76,7 @@ Adjoining $c$ and the $k$ logarithms increases transcendence degree by at most $
 
 ## 2. A zero gives two polynomial equations
 
-Write $v(n)=(v_q(n))_{q\in P}$ for the prime exponents of $n$, put $D=v(M)$, and use $X^u=\prod_{q\in P} X_q^{u_q}$. Define
+Write $`v(n)=(v_q(n))_{q\in P}`$ for the prime exponents of $`n`$, put $`D=v(M)`$, and use $`X^u=\prod_{q\in P} X_q^{u_q}`$. Define
 
 $$
 F=\sum_{n\in B}X^{v(n)},\qquad
