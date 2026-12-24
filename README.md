@@ -2,6 +2,8 @@
 
 **Erdős problems in Lean 4** · [Erdős 967 · finite Erdős–Ingham sums](results/erdos-967-finite/) · [Erdős 122 · clustering for the τ and ω cases](https://github.com/muhuuh/erdos-122-lean) · [12 December collection entry](results/erdos-122-clusters-of-n-plus-tau-n/) · [DOI 10.5281/zenodo.25455737](https://doi.org/10.5281/zenodo.25455737)
 
+**Geometry, partly in Lean 4** · [Fejes Tóth's conjecture (Fejes Toth) · sums of angles between lines in four and more dimensions](results/fejes-toth-angles-between-lines-4d-and-up/) · [Illustrated proof](https://github.com/muhuuh/fejes-toth-angle-sums)
+
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
 A few were open research problems. For the others we give the first machine-checked proof, a new route, or a Lean
@@ -20,6 +22,11 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
   Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
   [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) ·
   [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md) · [Original 13 December verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b)
+- **[Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions](results/fejes-toth-angles-between-lines-4d-and-up/)** (24 Dec 2026).
+  [@muhuuh](https://github.com/muhuuh), with Claude, proved new cases of a conjecture of 1959 on the largest sum of the angles between N lines through one point.
+  In dimensions 4 to 52 the proofs cover all multiples of the dimension, with a complete list of the best arrangements, and all very large N, in dimension 4 also all N up to 12, and in every dimension two large families of lines.
+  **Lean 4.33.1 checked the two families.** The other results are written proofs, partly with computer checks, and no mathematician has reviewed them yet. The conjecture itself stays open. [The results in detail](results/fejes-toth-angles-between-lines-4d-and-up/README.md#statement)
+  [Dedicated repository](https://github.com/muhuuh/fejes-toth-angle-sums) · [Short explanation](results/fejes-toth-angles-between-lines-4d-and-up/ONE_PAGER.md) · [Verification](results/fejes-toth-angles-between-lines-4d-and-up/VERIFY.md)
 
 ## Left to Solve collection
 

@@ -44,6 +44,7 @@ and how in everyday words, and what it means.
 ## Independent publications
 
 - [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/). Lean 4.34.1 [checked both proofs end to end](erdos-967-finite/VERIFY.md), for all finite sets and separately for $\{2,3,5\}$.
+- [Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions](fejes-toth-angles-between-lines-4d-and-up/). Lean 4.33.1 [checked two large families in every dimension](fejes-toth-angles-between-lines-4d-and-up/VERIFY.md). The other new cases are written proofs, partly with computer checks.
 
 ## Published from Left to Solve
 

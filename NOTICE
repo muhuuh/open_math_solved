@@ -16,6 +16,10 @@ The independent publication in results/erdos-967-finite/ includes our Lean deduc
 adapted helper lemmas and statements from Formal Conjectures. See that folder's NOTICE
 for attribution and the separate OpenAI theorem used in the mathematical proof.
 
+The independent publication in results/fejes-toth-angles-between-lines-4d-and-up/ belongs to
+https://github.com/muhuuh/fejes-toth-angle-sums. Copyright 2026 muhuuh, licensed under the
+Apache License 2.0. See the NOTICE there for credits.
+
 Problem texts quoted from MathOverflow are licensed CC BY-SA 4.0; each one links to its source.
 
 Explanations in README.md and ONE_PAGER.md files: Copyright 2026 muhuuh, licensed under

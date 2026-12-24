@@ -1,0 +1,22 @@
+name = "LineAngles"
+defaultTargets = ["Statement", "Final", "Sanity", "Theorem4", "Sanity4"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Statement"
+
+[[lean_lib]]
+name = "Final"
+
+[[lean_lib]]
+name = "Sanity"
+
+[[lean_lib]]
+name = "Theorem4"
+
+[[lean_lib]]
+name = "Sanity4"
