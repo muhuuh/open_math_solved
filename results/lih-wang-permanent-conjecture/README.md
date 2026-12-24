@@ -2,9 +2,11 @@
 
 [Dedicated edition with animation](https://github.com/muhuuh/lih-wang-permanent) · [Full mathematical proof](https://github.com/muhuuh/lih-wang-permanent/blob/main/part0_intro.md) · [Verification](VERIFY.md) · [History and credit](https://github.com/muhuuh/lih-wang-permanent/blob/main/HISTORY.md)
 
-Six people walk into a room with six chairs, and each of them picks a chair without talking to the others. They are lucky if all chairs are different. A coin decides whether they follow a plan or pick at random. **Is it always at least as good to toss one coin for the whole group as to let everyone toss a coin of their own?**
+Six people each pick one of six chairs without talking. They win if nobody picks the same chair as somebody else. They have agreed on a plan, but a coin decides whether to follow it or to pick at random. **Is one coin for the whole group always at least as good as one coin each?**
 
-In 1982, K.-W. Lih and E. T. H. Wang conjectured that the answer is yes, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time. For a doubly stochastic matrix $A$ of order $n$ and the matrix $J$ with all entries $1/n$ this says
+Say the plan gives each of three pairs two chairs of its own. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
+
+For a doubly stochastic matrix $A$ of order $n$ and the matrix $J$ with all entries $1/n$ this says
 
 $$
 \mathrm{per}\bigl((1-t)J+tA\bigr)\ \le\ (1-t)\ \mathrm{per}\ J+t\ \mathrm{per}\ A\qquad(0\le t\le\tfrac12).
@@ -43,7 +45,6 @@ We found all of these proofs ourselves, between 22 and 24 December 2026.
 | Written proof, and exact identities checked with whole numbers and fractions | The orders 6 to 10 and the part near $J$ |
 | Written proof, and scalar comparisons by programs with intervals or floating point with a safety margin | The large orders and the part far from $J$, with two independent programs for the main comparisons |
 | Written proof, partly with programs | The fifteen classes. [Which program checks which class](https://github.com/muhuuh/lih-wang-permanent/blob/main/VERIFY.md#the-classes-in-between) |
-| Not checked yet | Nothing is checked in Lean or by a mathematician yet |
 
 ## Statement
 
@@ -57,7 +58,7 @@ Two numbers measure the distance from $J$: $v(A)$, the sum of the squares of all
 | **4** | Near $J$: for every $n\ge11$ it holds if $v(A)$ is at most a number between .341 and .457 | 23 and 24 December 2026, **new** |
 | **5** | It holds for fifteen classes of matrices in between. [List of the classes](https://github.com/muhuuh/lih-wang-permanent#the-results) | 23 and 24 December 2026, **new** |
 
-"New" means that, in our searches up to 24 December 2026, we found no earlier proof. A recent text by C. Davis states the conjecture for all sufficiently large orders without saying how large. [Dates, searches and overlaps](https://github.com/muhuuh/lih-wang-permanent/blob/main/HISTORY.md#what-can-be-credited-to-this-work)
+"New" means that, in our searches up to 24 December 2026, we found no earlier proof. [Dates, searches and overlaps](https://github.com/muhuuh/lih-wang-permanent/blob/main/HISTORY.md#what-can-be-credited-to-this-work)
 
 ## Proof at a glance
 
