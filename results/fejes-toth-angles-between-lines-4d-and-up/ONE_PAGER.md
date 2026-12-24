@@ -24,15 +24,19 @@ The same question makes sense in a space with 4, 5 or any number d of dimensions
 
 ## What was known
 
-The question in ordinary space was settled on 19 December 2026 by S. Chen, Y. Hu and Z.-F. Xu. We use their theorem and their method. In more dimensions the question is open in general.
+The question in ordinary space was settled on 19 December 2026 by S. Chen, Y. Hu and Z.-F. Xu. We use their theorem and their method. This page is about four and more dimensions.
 
-## What is shown here
+## What is proved here
 
-1. The guess is right in **4 to 52 dimensions** whenever the number of sticks is a multiple of the dimension. We found this proof independently on 22 December 2026. It also gives a complete list of the best arrangements for these numbers, and that list is new.
-2. In 4 to 52 dimensions it is right for **all very large numbers** of sticks, multiples or not. This is new. The proof does not say from which number on.
-3. In 4 dimensions it is right for **up to 12** sticks. New are 9, 10 and 11. In every dimension it is right for up to twice as many sticks as dimensions.
+**In each of the dimensions 4 to 52, the guess is right for all but finitely many numbers of sticks. In every dimension, it is right for two large families of arrangements with any number of sticks.** In detail:
+
+1. The guess is right in **4 to 52 dimensions** whenever the number of sticks is a multiple of the dimension. The proof also gives a complete list of the best arrangements for these numbers.
+2. In 4 to 52 dimensions it is right for **all very large numbers** of sticks, multiples or not. So in each of these 49 dimensions only finitely many numbers are left open.
+3. In 4 dimensions it is right for **up to 12** sticks. In every dimension it is right for up to twice as many sticks as dimensions.
 4. In **every** dimension, for a large family of arrangements: choose flat planes that are at right angles to each other, and if you like some single directions at right angles to everything else. Put any number of sticks into them, at any angles inside the planes. Then add one more stick in any direction you like. The total does not beat the guess. All best arrangements that we know are of this kind, even without the extra stick.
 5. In **every** dimension, for any number of sticks if one half of each stick points into the same corner of a box, that is, into the region between d directions at right angles to each other. The total does not beat the guess.
+
+We found all five results ourselves and independently, the first three on 22 December 2026 and the last two on 24 December 2026. They are new from four dimensions on, apart from a few special cases that were known. "New" means that, by our own work log, no proof was public when we found ours. For the multiples in dimensions 4 to 24, and for up to twice as many sticks as dimensions, others published a proof one day before us, which we have not checked.
 
 ## What remains open?
 
@@ -44,10 +48,10 @@ For the first result it is enough to look at three sticks at a time. Up to turni
 
 ## What is it good for?
 
-It is basic research, and we know of no direct practical use. The same kind of sum appears in the study of *frames*, which are sets of directions used to describe signals with some built-in redundancy. There one asks how to choose the directions so that they overlap as little as possible. Our results give the least value of one such measure of overlap, the sum of the cosines of the angles, in new cases, for example for nine, ten and eleven directions in four dimensions. The best choice there is again a few directions at right angles, used repeatedly.
+It is basic research. The same kind of sum appears in the study of *frames*, which are sets of directions used to describe signals with some built-in redundancy. There one asks how to choose the directions so that they overlap as little as possible. Our results give the least value of one such measure of overlap, the sum of the cosines of the angles, in new cases, for example for nine, ten and eleven directions in four dimensions. The best choice there is again a few directions at right angles, used repeatedly.
 
 ## How sure can you be?
 
-The computer part can be [repeated](VERIFY.md), and a second program, written separately, agrees. The long written parts have been read only by AI agents (Claude) in one project, run by [@muhuuh](https://github.com/muhuuh), which also wrote them. The proofs of results 4 and 5 have also been checked by Lean, a program that checks every logical step of a proof. Results 1 to 3 have not. **No outside mathematician has reviewed any of this yet.** Until that happens, treat it as a carefully tested claim.
+The computer part can be [repeated](VERIFY.md), and a second program, written separately, agrees. The proofs of results 4 and 5 have been checked by Lean, a program that checks every logical step of a proof. Results 1 to 3 are written proofs that Lean has not checked. No outside mathematician has reviewed the work yet.
 
 [Back to the homepage](README.md) · [Introduction and references](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md)

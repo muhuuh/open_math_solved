@@ -23,9 +23,9 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
   [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) ·
   [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md) · [Original 13 December verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b)
 - **[Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions](results/fejes-toth-angles-between-lines-4d-and-up/)** (24 Dec 2026).
-  [@muhuuh](https://github.com/muhuuh), with Claude, proved new cases of a conjecture of 1959 on the largest sum of the angles between N lines through one point.
-  In dimensions 4 to 52 the proofs cover all multiples of the dimension, with a complete list of the best arrangements, and all very large N, in dimension 4 also all N up to 12, and in every dimension two large families of lines.
-  **Lean 4.33.1 checked the two families.** The other results are written proofs, partly with computer checks, and no mathematician has reviewed them yet. The conjecture itself stays open. [The results in detail](results/fejes-toth-angles-between-lines-4d-and-up/README.md#statement)
+  [@muhuuh](https://github.com/muhuuh), with Claude, proved the conjecture on the largest sum of the angles between N lines for all but finitely many N in each of the dimensions 4 to 52.
+  Among them are all multiples of the dimension, with a complete list of the best arrangements, and in dimension 4 all N up to 12. In every dimension the proofs also cover two large families of arrangements with any number of lines.
+  **Lean 4.33.1 checked the two families.** The other results are written proofs, partly with computer checks. No mathematician has reviewed the work yet. The full conjecture is still open. [The results in detail](results/fejes-toth-angles-between-lines-4d-and-up/README.md#statement)
   [Dedicated repository](https://github.com/muhuuh/fejes-toth-angle-sums) · [Short explanation](results/fejes-toth-angles-between-lines-4d-and-up/ONE_PAGER.md) · [Verification](results/fejes-toth-angles-between-lines-4d-and-up/VERIFY.md)
 
 ## Left to Solve collection
