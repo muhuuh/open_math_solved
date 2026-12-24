@@ -1,6 +1,6 @@
 # Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions
 
-[Dedicated edition with animation](https://github.com/muhuuh/fejes-toth-angle-sums) · [Full mathematical proof](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md) · [Lean verification](VERIFY.md) · [History and credit](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md)
+[Dedicated edition with animation](https://github.com/muhuuh/fejes-toth-angle-sums) · [Full mathematical proof](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md) · [Lean verification](VERIFY.md) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) · [History and credit](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md)
 
 Take $N$ lines through one point of $\mathbb R^d$, repetitions allowed. Any two of them enclose an angle between $0^\circ$ and $90^\circ$. **How large can the sum of all these angles be?**
 
@@ -90,6 +90,6 @@ def PlanesAndOneLine : Prop :=
 
 L. Fejes Tóth asked the question in [1959](https://doi.org/10.1007/BF02063286). The plane was settled by [F. Fodor, V. Vígh and T. Zarnócz](https://doi.org/10.1007/s00013-015-0847-1) and by [D. Bilyk and R. W. Matzke](https://arxiv.org/abs/1801.07837), three-dimensional space by [S. Chen, Y. Hu and Z.-F. Xu](https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three). Result 3 uses their method, and result 1 starts from their theorem. [B. Stone](https://github.com/blakestone-x/math) has the lines with at most two nonzero coordinates in one common basis, with all best arrangements among them. [All references](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md#references)
 
-[@muhuuh](https://github.com/muhuuh) chose the problem, set the goals and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md#contributors)
+[@muhuuh](https://github.com/muhuuh) chose the problem and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md#contributors)
 
 To cite this work, use the [citation file](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/CITATION.cff).

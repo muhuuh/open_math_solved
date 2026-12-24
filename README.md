@@ -26,7 +26,7 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
   [@muhuuh](https://github.com/muhuuh), with Claude, proved the conjecture on the largest sum of the angles between N lines for all but finitely many N in each of the dimensions 4 to 52.
   Among them are all multiples of the dimension, with a complete list of the best arrangements, and in dimension 4 all N up to 12. In every dimension the proofs also cover two large families of arrangements with any number of lines.
   **Lean 4.33.1 checked the two families.** The other results are written proofs, partly with computer checks. No mathematician has reviewed the work yet. The full conjecture is still open. [The results in detail](results/fejes-toth-angles-between-lines-4d-and-up/README.md#statement)
-  [Dedicated repository](https://github.com/muhuuh/fejes-toth-angle-sums) · [Short explanation](results/fejes-toth-angles-between-lines-4d-and-up/ONE_PAGER.md) · [Verification](results/fejes-toth-angles-between-lines-4d-and-up/VERIFY.md)
+  [Dedicated repository](https://github.com/muhuuh/fejes-toth-angle-sums) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) · [Short explanation](results/fejes-toth-angles-between-lines-4d-and-up/ONE_PAGER.md) · [Verification](results/fejes-toth-angles-between-lines-4d-and-up/VERIFY.md)
 
 ## Left to Solve collection
 
