@@ -23,8 +23,8 @@ cd programs/orders6to8
 python symbolic.py certificates/order6_half.json 4
 python symbolic.py certificates/order6_curvature.json 4
 cd ../large
-python cuts.py
-python cuts_second.py
+python levels.py
+python levels_second.py
 ```
 
 The first two programs print a line `RESULT` that ends with `IDENTITY HOLDS`, the other two end with `ALL CHECKS PASSED`.

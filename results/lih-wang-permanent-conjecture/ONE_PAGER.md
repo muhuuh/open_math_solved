@@ -34,9 +34,9 @@ The guess was proved for three people in 1982 and for four people in 2024 and 20
 
 ## What is proved here
 
-**The guess is right for every group of 500 billion people or more, and for groups of 6, 7, 8, 9 and 10 people, whatever the plan is.** In detail:
+**The guess is right for every group of 100,000 people or more, and for groups of 6, 7, 8, 9 and 10 people, whatever the plan is.** In detail:
 
-1. For **every number of people from 500 billion up** and every plan. This is the first proof that we know of with a definite size.
+1. For **every number of people from 100,000 up** and every plan. This is the first proof that we know of with a definite size.
 2. For **6, 7, 8, 9 and 10 people** and every plan. The two chances are equal only if the plan is itself the random pick.
 3. For every number of people from 8 up, for all plans that are **far from the random pick**.
 4. For every number of people from 11 up, for all plans that are **close to the random pick**.
@@ -46,13 +46,13 @@ We found all of these proofs ourselves, between 22 and 24 December 2026. The res
 
 ## What remains open?
 
-Groups of 11 people up to 500 billion, for plans that are neither far from the random pick nor close to it and not of one of the fifteen kinds.
+Groups of 11 up to 99,999 people, for plans that are neither far from the random pick nor close to it and not of one of the fifteen kinds.
 
 ## The ideas behind the proofs
 
 **Small groups.** The difference between the two chances is a long expression in the numbers of the plan. If you can write such an expression as a sum of squares, it can never be negative. A computer found such sums of squares. Checking them is much easier than finding them, and it needs only whole numbers and fractions.
 
-**Large groups.** Imagine that the chairs are uncovered one after the other, and each time you see who took it. How much you can still be surprised is measured by a number called entropy. Our estimate for each chair loses a little, and with a very large group these losses are small compared with the gain. The proof tries five different selections of chairs and people. From 500 billion people on, at least one of the five gives enough. All losses are tracked with explicit numbers, and this is where 500 billion comes from.
+**Large groups.** Imagine that the chairs are uncovered one after the other, and each time you see who took it. How much you can still be surprised is measured by a number called entropy. The proof looks at all orders in which the chairs can be uncovered and takes the average. Our estimate for each chair loses a little, and with a large group these losses are small compared with the gain. All losses are tracked with explicit numbers, and this is where 100,000 comes from.
 
 **Far and close.** If the plan is far from the random pick, the chance with the plan alone is so large that the common coin wins. If it is close, the difference of the two chances can be estimated term by term.
 

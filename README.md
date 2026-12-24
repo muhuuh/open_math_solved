@@ -4,7 +4,7 @@
 
 **Geometry, partly in Lean 4** · [Fejes Tóth's conjecture (Fejes Toth) · sums of angles between lines in four and more dimensions](results/fejes-toth-angles-between-lines-4d-and-up/) · [Illustrated proof](https://github.com/muhuuh/fejes-toth-angle-sums)
 
-**Matrix theory, written proofs with computer checks** · [The Lih–Wang permanent conjecture (Lih Wang) · every order from 5 · 10¹¹ up and the orders 6 to 10](results/lih-wang-permanent-conjecture/) · [Illustrated proof](https://github.com/muhuuh/lih-wang-permanent)
+**Matrix theory, written proofs with computer checks** · [The Lih–Wang permanent conjecture (Lih Wang) · every order from 100,000 up and the orders 6 to 10](results/lih-wang-permanent-conjecture/) · [Illustrated proof](https://github.com/muhuuh/lih-wang-permanent)
 
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
@@ -30,9 +30,9 @@ collection below. Those results were accepted on [Left to Solve](https://lefttos
   **Lean 4.33.1 checked the two families.** The other results are written proofs, partly with computer checks. No mathematician has reviewed the work yet. The full conjecture is still open. [The results in detail](results/fejes-toth-angles-between-lines-4d-and-up/README.md#statement)
   [Dedicated repository](https://github.com/muhuuh/fejes-toth-angle-sums) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) · [Short explanation](results/fejes-toth-angles-between-lines-4d-and-up/ONE_PAGER.md) · [Verification](results/fejes-toth-angles-between-lines-4d-and-up/VERIFY.md)
 - **[The Lih–Wang permanent conjecture · One coin for everybody, or one coin each?](results/lih-wang-permanent-conjecture/)** (24 Dec 2026).
-  [@muhuuh](https://github.com/muhuuh), with Claude and OpenAI Codex, proved this conjecture of 1982 on permanents of doubly stochastic matrices for every order n ≥ 5 · 10¹¹ and for the orders 6, 7, 8, 9 and 10.
+  [@muhuuh](https://github.com/muhuuh), with Claude and OpenAI Codex, proved this conjecture of 1982 on permanents of doubly stochastic matrices for every order n ≥ 100,000 and for the orders 6, 7, 8, 9 and 10.
   For the orders in between the proofs cover all matrices far from the even matrix with all entries 1/n, all matrices close to it, and fifteen classes of other matrices.
-  These are written proofs with computer checks. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 11 up to 5 · 10¹¹ are still open. [The results in detail](results/lih-wang-permanent-conjecture/README.md#statement)
+  These are written proofs with computer checks. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 11 up to 99,999 are still open. [The results in detail](results/lih-wang-permanent-conjecture/README.md#statement)
   [Dedicated repository](https://github.com/muhuuh/lih-wang-permanent) · [Short explanation](results/lih-wang-permanent-conjecture/ONE_PAGER.md) · [Verification](results/lih-wang-permanent-conjecture/VERIFY.md)
 
 ## Left to Solve collection
