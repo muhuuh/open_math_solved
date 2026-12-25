@@ -10,7 +10,7 @@ In [Problem 2 of his 1997 article](https://web.archive.org/web/20231014012811id_
 
 | | |
 |---|---|
-| Historical status | A proof of the specified divisor case, with priority still under review. The distinct prime case formalizes a known result using a simplified construction. |
+| Historical status | The first published proof of the divisor case that we know of. Erdős reported the result in 1997 without giving a proof. The distinct prime case formalizes a known result using a simplified construction. |
 | Dates | Proof completed and filed on 11 December 2026. Merged upstream on 12 December 2026, 00:34 UTC ([PR #257151](https://github.com/lefttosolve2/open-math-agents/pull/257151), merge commit `0d8aa42`). |
 | Size | One file, 8,575 lines, 398,549 bytes. About 4,970 lines are merged kits by other contributors, copied with credit ([Layout](#layout-of-prooflean)). |
 | Build | 243 s for the upstream checker on a laptop with the Mathlib cache (Lean 4.33.1). Passed the upstream CI check. |
@@ -24,7 +24,7 @@ In [Problem 2 of his 1997 article](https://web.archive.org/web/20231014012811id_
 | Checked by Lean | Only the final theorem `OMA.solution`, which has the type of the Left to Solve statement: the clustering property for $\omega$ measured against $\log\log n$, and for $\tau$ measured against $(\log n)^{\log 2}$ |
 | Argued on paper, not checked by Lean | The prose descriptions of the proof below; the stronger reference size $(\log n)^{3/4}$ for $\tau$ ([Scope](#scope-erdős-problem-122-and-its-readings)); the [consequence](#consequences) for $n+\tau(n)=t$ |
 | Not checked by Lean | That the Lean statement is the right reading of Erdős's 1997 sentence. The statement's author explains the choices in the file, and we summarize them under [Scope](#scope-erdős-problem-122-and-its-readings). The statements about the literature and about novelty. |
-| Further review | A specialist assessment of the $\tau$ proof and priority, and direct access to [Er97e]. See [Prior work](#prior-and-related-work). |
+| Further review | A specialist assessment of the $\tau$ proof and of the claim to be first, and direct access to [Er97e]. See [Prior work](#prior-and-related-work). |
 
 ## Statement
 

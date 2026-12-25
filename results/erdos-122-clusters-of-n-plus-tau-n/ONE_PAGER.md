@@ -53,7 +53,7 @@ The proof reuses Lean libraries that other contributors to Left to Solve had bui
 
 Erdős's 1997 remark concerns two functions, $\omega(n)$ and $\tau(n)$. Lean checks a precise reading of both cases. The distinct prime case follows from a published theorem. The erdosproblems.com catalog lists the remark as Problem 122, but it asks a broader question: *which* functions have a related property. This proof does not answer that question. Erdős also guessed that the property fails for Euler's totient function $\varphi(n)$ and the sum of divisors $\sigma(n)$, and that guess remains open.
 
-We have not found a published proof of the divisor case at the stated scale. Questions of historical interpretation and priority still warrant specialist review. [Sources and credit](https://github.com/muhuuh/erdos-122-lean/blob/main/HISTORY.md)
+For the divisor case, this is the first published proof that we know of. Questions of historical interpretation still warrant specialist review. [Sources and credit](https://github.com/muhuuh/erdos-122-lean/blob/main/HISTORY.md)
 
 ## Credits
 
