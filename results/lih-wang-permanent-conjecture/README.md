@@ -12,14 +12,14 @@ $$
 \mathrm{per}\bigl((1-t)J+tA\bigr)\ \le\ (1-t)\ \mathrm{per}\ J+t\ \mathrm{per}\ A\qquad(0\le t\le\tfrac12).
 $$
 
-Others have proved it for $n=3$ and $n=4$. **We prove it for every order $n\ge28000$, and for the orders 6, 7, 8, 9, 10 and 11, for all doubly stochastic matrices.**
+Others have proved it for $n=3$ and $n=4$. **We prove it for every order $n\ge10400$, and for the orders 6, 7, 8, 9, 10 and 11, for all doubly stochastic matrices.**
 
 **New in this work** ([what "new" means](#statement))
 
-- **Every order $n\ge28000$**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds.
+- **Every order $n\ge10400$**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds.
 - **The orders 6, 7, 8, 9, 10 and 11**, for all matrices. For the orders 6 to 10 this comes with the complete answer when the two sides are equal.
 - **All matrices far from $J$**, for every order from 8 up, and **all matrices close to $J$**, for every order from 11 up.
-- **Fifteen classes of matrices in between**, for example all matrices without large entries, all matrices without small entries, and all matrices with at most two different rows.
+- **Fifteen classes of matrices in between**, for example all matrices without large entries, all matrices without small entries, and all matrices of order 22 or more with at most four different rows.
 
 We found all of these proofs ourselves, between 22 and 24 December 2026.
 
@@ -27,14 +27,14 @@ We found all of these proofs ourselves, between 22 and 24 December 2026.
 
 [![Six people choose among six chairs. With one coin for the whole group the chance that all chairs are different grows along a straight line. With one coin each it stays below that line.](figures/coins.gif)](ONE_PAGER.md)
 
-**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 12 up to 27,999 are still open. [What remains open](#scope-and-open-questions)
+**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 12 up to 10,399 are still open. [What remains open](#scope-and-open-questions)
 
 ## Facts
 
 | | |
 |---|---|
 | Kind of publication | Independent publication by [@muhuuh](https://github.com/muhuuh), with Claude and OpenAI Codex. It is not part of the Left to Solve collection. |
-| Dates | The orders 6 to 10 were proved on 22 and 23 December 2026 and order 11 on 24 December. All large orders were proved on 23 December with a first explicit size and on 24 December with 28,000. [All dates](https://github.com/muhuuh/lih-wang-permanent/blob/main/HISTORY.md#dates-of-our-own-work) |
+| Dates | The orders 6 to 10 were proved on 22 and 23 December 2026 and order 11 on 24 December. All large orders were proved on 23 December with a first explicit size and on 24 December with 10,400. [All dates](https://github.com/muhuuh/lih-wang-permanent/blob/main/HISTORY.md#dates-of-our-own-work) |
 | Proofs | [An introduction and eight parts](https://github.com/muhuuh/lih-wang-permanent#map-of-the-files) and [24 pages](https://github.com/muhuuh/lih-wang-permanent/tree/main/proofs) on the classes and tools |
 | Programs | [Python programs and certificates](https://github.com/muhuuh/lih-wang-permanent/tree/main/programs) |
 
@@ -52,7 +52,7 @@ Two numbers measure the distance from $J$: $v(A)$, the sum of the squares of all
 
 | | Result | Found |
 |---|---|---|
-| **1** | The conjecture holds for every order $n\ge28000$, for all $A$ and all $t$ | 24 December 2026, **new**: the first explicit size that we know of |
+| **1** | The conjecture holds for every order $n\ge10400$, for all $A$ and all $t$ | 24 December 2026, **new**: the first explicit size that we know of |
 | **2** | It holds for the orders 6, 7, 8, 9, 10 and 11, for all $A$ and all $t$. For the orders 6 to 10 and $0\lt t\le\frac12$ equality holds only for $A=J$ | 22 to 24 December 2026, **new** |
 | **3** | Far from $J$: for every $n\ge8$ it holds if $H(A)$ is at least a number between 1.452 and 1.803 | 23 December 2026, **new** |
 | **4** | Near $J$: for every $n\ge11$ it holds if $v(A)$ is at most a number between .341 and .457 | 23 and 24 December 2026, **new** |
@@ -70,7 +70,7 @@ Two numbers measure the distance from $J$: $v(A)$, the sum of the squares of all
 
 ## Scope and open questions
 
-For general matrices the orders $12\le n\lt28000$ are open. For these orders the conjecture is proved far from $J$, near $J$ and for the fifteen classes. The next steps are a proof for all orders without a gap, and a check of the proofs in Lean.
+For general matrices the orders $12\le n\lt10400$ are open. For these orders the conjecture is proved far from $J$, near $J$ and for the fifteen classes. The next steps are a proof for all orders without a gap, and a check of the proofs in Lean.
 
 ## Prior work and credits
 
