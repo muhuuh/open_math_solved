@@ -23,7 +23,7 @@ A line is given by a unit vector of `EuclideanSpace ℝ (Fin d)`. `angleSum v` i
 | `MultipleAxesAndFurtherLines` | `Proofs.multipleAxesAndFurtherLines` | Corollary 4.2, also with all further lines equal |
 | `PlanesLinesAndFurtherLines` | `Proofs.planesLinesAndFurtherLines` | Remark 1 after Corollary 4.2 |
 | `Theorem5` | `Proofs.theorem5` | Theorem 5 of part 4 |
-| `CoordinatePlanes` | `Proofs.coordinatePlanes` | Corollary 4.3 (known, B. Stone) |
+| `CoordinatePlanes` | `Proofs.coordinatePlanes` | Corollary 4.3 (also found and first published by B. Stone) |
 | `NonnegativeCoordinates` | `Proofs.nonnegativeCoordinates` | Corollary 4.4 |
 | `OrthogonalParts` | `Proofs.orthogonalParts` | Corollary 4.5, also for parts of any dimension in which the conjecture holds |
 | `OneCommonPart` | `Proofs.oneCommonPart` | Corollary 4.5, last sentence |

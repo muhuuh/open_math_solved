@@ -13,7 +13,7 @@ Six lines that are spread out evenly in ordinary space reach $952^\circ$. Three 
 - **All very large numbers of lines** in each of the dimensions 4 to 52. Only finitely many numbers are left open there.
 - **All multiples of the dimension** in dimensions 4 to 52, with the **complete list of all best arrangements**.
 - **Every number of lines up to 12** in dimension 4, and up to $2d$ in every dimension $d$ from 4 on.
-- **Two large families of arrangements** with any number of lines, in every dimension from 4 on, checked by Lean. Only a [special case](#prior-work-and-credits) of them was known.
+- **Two large families of arrangements** with any number of lines, in every dimension from 4 on, checked by Lean. Only a [special case](#prior-work-and-credits) of them was published before.
 
 We found all of these results ourselves and independently, the first three on 22 December 2026 and the two families on 24 December 2026.
 
@@ -55,7 +55,7 @@ $$
 | **2** | For $4\le d\le52$ the conjecture holds for all $N\ge N_0(d)$, so only finitely many $N$ are left open in each of these dimensions | 22 December 2026, **new** |
 | **3** | In $\mathbb R^4$ the conjecture holds for all $N\le12$. In every dimension it holds for all $N\le2d$ | 22 December 2026, **new** for $d\ge4$, except at most $d+2$ lines, which were known |
 | **4** | In every dimension the bound holds for $d$ mutually orthogonal lines, each repeated at least $3.5(m-1)$ times, and $m$ further lines in any position | 24 December 2026, **new** for $d\ge4$ |
-| **5** | In every dimension and for every $N$ the bound holds if all lines are spanned by vectors with nonnegative coordinates in one common orthonormal basis. It also holds for any lines inside mutually orthogonal planes and lines, together with any number of copies of one more line | 24 December 2026, **new** for $d\ge4$, except lines with at most two nonzero coordinates in one common basis |
+| **5** | In every dimension and for every $N$ the bound holds if all lines are spanned by vectors with nonnegative coordinates in one common orthonormal basis. It also holds for any lines inside mutually orthogonal planes and lines, together with any number of copies of one more line | 24 December 2026, **new** for $d\ge4$. We found the case of at most two nonzero coordinates in one common basis on 22 December 2026, and [B. Stone published it first](#prior-work-and-credits) |
 
 "New" means that, by our own work log, no proof was public when we found ours. For the multiples in dimensions 4 to 24, and for up to $2d$ lines, others published a proof one day before us, which we have not checked. [Dates, searches and exceptions](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md#what-can-be-credited-to-this-work)
 
@@ -88,7 +88,7 @@ def PlanesAndOneLine : Prop :=
 
 ## Prior work and credits
 
-L. Fejes Tóth asked the question in [1959](https://doi.org/10.1007/BF02063286). The plane was settled by [F. Fodor, V. Vígh and T. Zarnócz](https://doi.org/10.1007/s00013-015-0847-1) and by [D. Bilyk and R. W. Matzke](https://arxiv.org/abs/1801.07837), three-dimensional space by [S. Chen, Y. Hu and Z.-F. Xu](https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three). Result 3 uses their method, and result 1 starts from their theorem. The cases of d + 1 and d + 2 lines in every dimension were known from [M. Pelteshki and teammates](https://github.com/mpelteshki/climbing-to-the-frontier) (September 2026) and [S. Fujita](https://doi.org/10.6084/m9.figshare.35453830.v1) (21 December 2026, with all best arrangements). [B. Stone](https://github.com/blakestone-x/math) has the lines with at most two nonzero coordinates in one common basis, with all best arrangements among them. [All references](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md#references)
+L. Fejes Tóth asked the question in [1959](https://doi.org/10.1007/BF02063286). The plane was settled by [F. Fodor, V. Vígh and T. Zarnócz](https://doi.org/10.1007/s00013-015-0847-1) and by [D. Bilyk and R. W. Matzke](https://arxiv.org/abs/1801.07837), three-dimensional space by [S. Chen, Y. Hu and Z.-F. Xu](https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three). Result 3 uses their method, and result 1 starts from their theorem. The cases of d + 1 and d + 2 lines in every dimension were known from [M. Pelteshki and teammates](https://github.com/mpelteshki/climbing-to-the-frontier) (September 2026) and [S. Fujita](https://doi.org/10.6084/m9.figshare.35453830.v1) (21 December 2026, with all best arrangements). We found the bound for lines with at most two nonzero coordinates in one common basis on 22 December 2026, by our own work log. [B. Stone](https://github.com/blakestone-x/math) published this case first, later that day, with all best arrangements. [All references](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md#references)
 
 [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md#contributors)
 
