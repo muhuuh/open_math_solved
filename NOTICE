@@ -24,6 +24,11 @@ The independent publication in results/lih-wang-permanent-conjecture/ belongs to
 https://github.com/muhuuh/lih-wang-permanent. Copyright 2026 muhuuh, licensed under the
 Apache License 2.0. See the NOTICE there for credits.
 
+The pages in results/mo-234062-nikolov-rafailov-conjecture/ and
+results/mo-452479-three-primes-with-equal-gaps/ belong to https://github.com/muhuuh/nikolov-rafailov-lean and
+https://github.com/muhuuh/prime-progressions-lean. Copyright 2026 muhuuh, licensed under the Apache License 2.0.
+The Lean files are in those repositories. See the NOTICE there for credits.
+
 Problem texts quoted from MathOverflow are licensed CC BY-SA 4.0; each one links to its source.
 
 Explanations in README.md and ONE_PAGER.md files: Copyright 2026 muhuuh, licensed under

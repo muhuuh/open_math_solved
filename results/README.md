@@ -17,7 +17,8 @@ Each folder is written and reviewed on its own before it is added here. The over
     └── Proof.lean       our Lean proof or deduction
 ```
 
-For the Left to Solve collection, `Proof.lean` is byte-identical to the merged file. Independent
+For the Left to Solve collection, `Proof.lean` is byte-identical to the merged file. Some results keep their
+Lean files only in their dedicated repository, and `VERIFY.md` links to them. Independent
 publications identify any external input and document the scope of each check in `VERIFY.md`.
 A result can include additional Lean files for separate arguments.
 
@@ -45,9 +46,11 @@ and how in everyday words, and what it means.
 
 - [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/). Lean 4.34.1 [checked both proofs end to end](erdos-967-finite/VERIFY.md), for all finite sets and separately for $\{2,3,5\}$.
 - [Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions](fejes-toth-angles-between-lines-4d-and-up/). Proved for all but finitely many numbers of lines in each of the dimensions 4 to 52, with written proofs and partly with computer checks. Lean 4.33.1 [checked two large families in every dimension](fejes-toth-angles-between-lines-4d-and-up/VERIFY.md).
-- [The Lih–Wang permanent conjecture · One coin for everybody, or one coin each?](lih-wang-permanent-conjecture/). Proved for every order from 100,000 up and for the orders 6 to 10, and for the orders in between for all matrices far from the even matrix, all matrices close to it and fifteen further classes, with written proofs and [computer checks](lih-wang-permanent-conjecture/VERIFY.md), not yet in Lean.
+- [The Lih–Wang permanent conjecture · One coin for everybody, or one coin each?](lih-wang-permanent-conjecture/). Proved for every order from 10,400 up and for the orders 6 to 11, and for the orders in between for all matrices far from the even matrix, all matrices close to it and fifteen further classes, with written proofs and [computer checks](lih-wang-permanent-conjecture/VERIFY.md), not yet in Lean.
 
 ## Published from Left to Solve
 
+- [mo-234062 · The Nikolov–Rafailov conjecture: when does a sum of distances never change?](mo-234062-nikolov-rafailov-conjecture/) (Nikolov and Rafailov, 2012)
+- [mo-452479 · Three primes with equal gaps: how fast does their weighted number grow?](mo-452479-three-primes-with-equal-gaps/) (MathOverflow, 2023)
 - [mo-107534 · Ratios of consecutive power sums are log-convex](mo-107534-log-convexity-of-power-sum-ratios/) (van de Lune–te Riele conjecture, 2005)
 - [erdos-122 · Erdős's claimed τ case of Problem 122: the values n + τ(n) cluster](erdos-122-clusters-of-n-plus-tau-n/) (Erdős, 1997)
