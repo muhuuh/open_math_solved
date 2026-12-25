@@ -1,4 +1,4 @@
-# How to check the proof on three primes with equal gaps
+# How to check the proof on three primes in arithmetic progression
 
 [Result](README.md) · [One-pager](ONE_PAGER.md) · [Dedicated edition](https://github.com/muhuuh/prime-progressions-lean)
 

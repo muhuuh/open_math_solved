@@ -1,6 +1,6 @@
 # Toolkit
 
-Things we built while solving the problems in [`results/`](../results/) that others can reuse.
+Things we built while solving the problems in [`results/`](../results/README.md) that others can reuse.
 
 ## Methods (`methods/`)
 
