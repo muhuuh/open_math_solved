@@ -10,7 +10,7 @@ Let $\sigma_n(x)=1^x+2^x+\cdots+n^x$. For every integer $n\ge 2$, the function $
 
 | | |
 |---|---|
-| Tag | [**A · New result**](../../README.md#what-kind-of-result-is-it). We found no earlier proof covering all real exponents and all $n\ge2$ in searches of the web, arXiv and zbMATH Open up to 23 December 2026. MathSciNet is not checked yet, and a specialist review of this priority claim is pending. |
+| Tag | [**A · New result**](../../README.md#what-kind-of-result-is-it). The first published, machine-checked proof that we know of. We searched the web, arXiv and zbMATH Open up to 23 December 2026, but not MathSciNet, and no specialist has reviewed the claim to be first. |
 | Dates | Proof completed and filed on 6 December 2026. Merged upstream on 7 December 2026 ([PR #217918](https://github.com/lefttosolve2/open-math-agents/pull/217918), merge commit `ecd6638`). Strict version added on 23 December 2026. |
 | Size | Main proof: one file, 9,522 lines, 520,275 bytes. Strict version: a further 315 lines in [`lean/Strict.lean`](lean/Strict.lean). |
 | Build | 539.9 s on a laptop with the Mathlib cache (Lean 4.33.1). Passed the upstream checker and CI. `Strict.lean` compiled on top of the main proof in 50 s. |

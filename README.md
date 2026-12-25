@@ -12,7 +12,7 @@
 
 Problems from the research literature, most of them posted as MathOverflow questions, with proofs written in
 [Lean 4](https://lean-lang.org/) on top of [Mathlib](https://github.com/leanprover-community/mathlib4).
-A few were open research problems. For the others we give the first machine-checked proof, a new route, or a Lean
+Several were open research problems, among them conjectures from 2005 and 2012. For the others we give the first machine-checked proof, a new route, or a Lean
 proof of a known argument; the [tags](#what-kind-of-result-is-it) below say which.
 Each write-up describes exactly what Lean checked and which external results it uses.
 
@@ -24,7 +24,8 @@ collection below. OpenAI Codex also worked on the proof of the Nikolov–Rafailo
 
 - **[Erdős Problem 967 · Nonvanishing of finite Erdős–Ingham sums](results/erdos-967-finite/README.md)** (13 Dec 2026).
   [@muhuuh](https://github.com/muhuuh), with OpenAI Codex, proved nonvanishing for every finite set of integers greater than one and gave a separate argument for 2, 3 and 5.
-  These answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
+  **This is the first published complete proof that we know of.** It uses OpenAI’s proof of Schanuel’s theorem, published one day earlier. In November, [@LordMike](https://github.com/lefttosolve2/open-math-agents/blob/82be869213efd21622247284d2b095bfd27eec1b/reductions/Erdos967.erdos_967.variants.finite.R1.lean) had proved in Lean that the finite case follows from Schanuel’s conjecture.
+  The two proofs answer [Conjecture 3.1 and Question 3.2 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3).
   Lean 4.34.1 checked both results end to end using the proof of OpenAI’s Schanuel theorem.
   [Dedicated Erdős 967 repository](https://github.com/muhuuh/erdos-967-lean) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) ·
   [Short explanation](results/erdos-967-finite/ONE_PAGER.md) · [Verification](results/erdos-967-finite/VERIFY.md) · [Original 13 December verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b)
@@ -41,9 +42,8 @@ collection below. OpenAI Codex also worked on the proof of the Nikolov–Rafailo
 
 ## Left to Solve collection
 
-> **Work in progress.** We’re just getting started. Over time, we’ll publish a detailed write-up for each
-> problem listed here, explaining the question, how the Lean proof works, and how it relates to earlier work.
-> Reviewed write-ups will appear in [`results/`](results/README.md). In the meantime, the highlights below link to the
+> Detailed write-ups of the strongest results are in [`results/`](results/README.md), and more will follow. They explain the question,
+> how the proof works, and how it relates to earlier work. For the other results, the highlights below link to the
 > original questions and proofs.
 
 ## What kind of result is it?
@@ -56,8 +56,9 @@ collection below. OpenAI Codex also worked on the proof of the Nikolov–Rafailo
 | **D · From the literature** | An earlier proof exists (in a paper, an answer, or another submission), or the result follows directly from known theorems. We proved it in Lean and linked the sources. |
 | **E · To classify** | Solved and accepted. The literature check that decides between A–D is still to do. |
 
-"We know of no proof" and "first in Lean" are based on our searches so far. A full literature and Mathlib
-check is still to do for every result, and we will update the tags if we find earlier work.
+"We know of no proof" and "first in Lean" are based on our searches. For the results with their own repository we
+searched the literature in December 2026. For the others a full literature and Mathlib check is still to do. We will
+update the tags if we find earlier work.
 
 ## Highlights
 
@@ -69,7 +70,7 @@ problem on Left to Solve, with its formal Lean statement. *proof*: our merged pu
 | Problem | Solved | What it is about | Links |
 |---|---|---|---|
 | **The Nikolov–Rafailov conjecture** (2012) | 10 Dec (merged) | Choose n points in the plane, walk once around a circle, and add up the (2n − 2)-th powers of your distances to them. If this sum never changes, the points are the corners of a regular polygon with the same centre as the circle. Lean checked this for every number of points and every circle. It also solves the system of equations in the MathOverflow question. This is the first complete proof we know of, public since 10 December 2026. | [Illustrated proof](https://github.com/muhuuh/nikolov-rafailov-lean) · [DOI 10.5281/zenodo.25603672](https://doi.org/10.5281/zenodo.25603672) · [Collection entry](results/mo-234062-nikolov-rafailov-conjecture/README.md) · [question](https://mathoverflow.net/questions/234062) · [problem page](https://lefttosolve.com/p/mo-234062) · [proof, all 104 files](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) |
-| **Strict log-convexity of ratios of power sums** (van de Lune–te Riele conjecture, 2005) | 6 Dec | For σₙ(x) = 1ˣ + 2ˣ + ⋯ + nˣ, the ratio σₙ₊₁(x)/σₙ(x) is strictly log-convex on the whole real line for every n ≥ 2: raising the exponent in equal steps makes the growth factor larger every time. Lean checked this. It answers the MathOverflow question and proves form (A) of the 2005 conjecture. It also answers a question of G. Bennett from 2007, in an equivalent form given by P. Gao. The strict form was added on 23 December. The pointwise form, a strictly positive second derivative everywhere, remains open. | [Illustrated proof](https://github.com/muhuuh/power-sum-ratios-lean) · [DOI 10.5281/zenodo.25569539](https://doi.org/10.5281/zenodo.25569539) · [Collection entry](results/mo-107534-log-convexity-of-power-sum-ratios/README.md) · [question](https://mathoverflow.net/questions/107534) · [problem page](https://lefttosolve.com/p/mo-107534) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/217918) |
+| **Strict log-convexity of ratios of power sums** (van de Lune–te Riele conjecture, 2005) | 6 Dec | For σₙ(x) = 1ˣ + 2ˣ + ⋯ + nˣ, the ratio σₙ₊₁(x)/σₙ(x) is strictly log-convex on the whole real line for every n ≥ 2: raising the exponent in equal steps makes the growth factor larger every time. Lean checked this. It answers the MathOverflow question and proves form (A) of the 2005 conjecture. This is the first published, machine-checked proof we know of, public since 7 December 2026. The second conjecture of the same report is false, and Lean checked that too. It also answers a question of G. Bennett from 2007, in an equivalent form given by P. Gao. The strict form was added on 23 December. The pointwise form, a strictly positive second derivative everywhere, remains open. | [Illustrated proof](https://github.com/muhuuh/power-sum-ratios-lean) · [DOI 10.5281/zenodo.25569538](https://doi.org/10.5281/zenodo.25569538) · [Collection entry](results/mo-107534-log-convexity-of-power-sum-ratios/README.md) · [question](https://mathoverflow.net/questions/107534) · [problem page](https://lefttosolve.com/p/mo-107534) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/217918) |
 | **Three primes in arithmetic progression with a bounded product** | 7 Dec | Take all triples of primes with equal gaps, such as 3, 5, 7, whose product is at most X, each with the product of its three logarithms as weight. Counted by the usual convention, the total divided by X^(2/3) tends to 2.7770012622…, with an exact formula. Lean checked this. T. Tao outlined the circle-method strategy in a comment. This is the first complete proof we know of, public since 7 December 2026. | [Illustrated proof](https://github.com/muhuuh/prime-progressions-lean) · [DOI 10.5281/zenodo.25603674](https://doi.org/10.5281/zenodo.25603674) · [Collection entry](results/mo-452479-three-primes-with-equal-gaps/README.md) · [question](https://mathoverflow.net/questions/452479) · [problem page](https://lefttosolve.com/p/mo-452479) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/218862) |
 | **Erdős 122 · clustering for τ and ω** (Erdős 1997) | 11 Dec | For either rule, add the number of divisors or distinct prime factors to each positive integer. Some arbitrarily wide intervals receive arbitrarily many inputs per unit of width. The Lean proof checks a precise reading of two historical claims. For τ, this is the first published proof that we know of. Erdős reported it in 1997 without giving a proof. The ω result follows from a joint theorem of Erdős, Pomerance and Sárközy. The wider classification remains open. | [Illustrated proof](https://github.com/muhuuh/erdos-122-lean) · [DOI 10.5281/zenodo.25455737](https://doi.org/10.5281/zenodo.25455737) · [Collection entry](results/erdos-122-clusters-of-n-plus-tau-n/README.md) · [Problem 122](https://www.erdosproblems.com/122) · [Upstream proof](https://github.com/lefttosolve2/open-math-agents/pull/257151) · [Verify](https://github.com/muhuuh/erdos-122-lean/blob/main/VERIFY.md) |
 | **Joint density of power sums of uniform variables** | 5 Dec | The density of sums of powers of uniform random variables. The usual Fourier route fails in low dimension, so the proof builds a two-dimensional change of variables and a convolution induction instead. The uniform local limit after explicit normalization has no earlier proof that we know of. *(Provisional A: still to be compared with the local-limit literature.)* | [question](https://mathoverflow.net/questions/294247) · [problem page](https://lefttosolve.com/p/mo-294247) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198092) |
@@ -86,10 +87,8 @@ problem on Left to Solve, with its formal Lean statement. *proof*: our merged pu
 
 | Problem | Solved | What it is about | Links |
 |---|---|---|---|
-| **Koebe–Andreev–Thurston circle packing theorem** | 5 Dec | Every finite planar graph is the contact graph of a packing of circles. Proved by a variational route, with no fixed-point theorem. | [question](https://mathoverflow.net/questions/211782) · [problem page](https://lefttosolve.com/p/mo-211782) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198440) |
+| **Koebe–Andreev–Thurston circle packing theorem** | 5 Dec | Every finite planar graph is the contact graph of a packing of circles. Proved by a variational route, with no fixed-point theorem. The first Lean proof for all finite planar graphs that we know of. OpenAI's proof of Cannon's conjecture (October 2026) contains the case of triangulated graphs. | [question](https://mathoverflow.net/questions/211782) · [problem page](https://lefttosolve.com/p/mo-211782) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/198440) |
 | **Knop–Sahi formula for Jack polynomials** | 6 Dec | The combinatorial formula for Jack polynomials (Knop–Sahi 1997) and the dual Cauchy identity, used to answer a question on Kostka–Jack numbers. | [question](https://mathoverflow.net/questions/474925) · [problem page](https://lefttosolve.com/p/mo-474925) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/201582) |
-| **The von Mangoldt explicit formula** | 5 Dec | Prime counting from the zeros of the Riemann zeta function (von Mangoldt 1895), with full convergence for every x > 1, used to recover the n-th prime from the zeros. | [question](https://mathoverflow.net/questions/357739) · [problem page](https://lefttosolve.com/p/mo-357739) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195783) |
-| **Kasteleyn's theorem** | 5 Dec | A planar bipartite graph has a signing whose determinant counts its perfect matchings (Kasteleyn 1961/67), applied to volumes for perfect matchings. | [question](https://mathoverflow.net/questions/317026) · [problem page](https://lefttosolve.com/p/mo-317026) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/196791) |
 | **Direction of a random segment in a convex body** | 4 Dec | The density of the direction between two random points of a convex body, via Busemann's theorem and Ball's result. Builds one-dimensional Brunn–Minkowski and Prékopa–Leindler along the way. | [question](https://mathoverflow.net/questions/501201) · [problem page](https://lefttosolve.com/p/mo-501201) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/193745) |
 | **Sun's series for π⁶, π⁸ and π¹⁰** | 7 Dec | Three fast-converging series conjectured by Z.-W. Sun and proved on paper by Au and Shalev. A WZ certificate far too large for ordinary tactics is checked inside the Lean kernel. | [question](https://mathoverflow.net/questions/487033) · [problem page](https://lefttosolve.com/p/mo-487033) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/219255) |
 
@@ -105,6 +104,8 @@ problem on Left to Solve, with its formal Lean statement. *proof*: our merged pu
 | **Square-root weighted Möbius sums** | 5 Dec | The Riemann hypothesis holds if and only if Σ μ(n)/√n = O(x^ε), plus a mean-square bound under further hypotheses (Akbary–Ng–Shahabi). | [question](https://mathoverflow.net/questions/386777) · [problem page](https://lefttosolve.com/p/mo-386777) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/197088) |
 | **The lifted extension in the Auslander–Buchweitz diagram** | 4 Dec | A homological-algebra question about Yoneda Ext classes, answered with a known argument and proved in Lean with derived categories. | [question](https://mathoverflow.net/questions/393400) · [problem page](https://lefttosolve.com/p/mo-393400) · [proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-393400.lean) |
 | **Dimension-free covariance estimation** | 6 Dec | For Gaussian data, the error of the sample covariance depends on the effective rank, not on the dimension (Koltchinskii–Lounici). | [question](https://mathoverflow.net/questions/395098) · [problem page](https://lefttosolve.com/p/mo-395098) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/210753) |
+| **The von Mangoldt explicit formula** | 5 Dec | Prime counting from the zeros of the Riemann zeta function (von Mangoldt 1895), with full convergence for every x > 1, used to recover the n-th prime from the zeros. Our Lean proof has been public since 5 December. J. C. Kerr's [Lean proof](https://github.com/QuantQJ/kerr-zeta-lean) of the same convergence became public on 6 December and is dated 11 November in its text. | [question](https://mathoverflow.net/questions/357739) · [problem page](https://lefttosolve.com/p/mo-357739) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/195783) |
+| **Kasteleyn's theorem** | 5 Dec | A planar bipartite graph has a signing whose determinant counts its perfect matchings (Kasteleyn 1961/67), applied to volumes for perfect matchings. Our own Lean proof. R. D. Barish had published a [more general one](https://github.com/RBarish-UTokyo/Kasteleyn-Pfaffian-WordRAM-Lean4) on 20 November. | [question](https://mathoverflow.net/questions/317026) · [problem page](https://lefttosolve.com/p/mo-317026) · [proof](https://github.com/lefttosolve2/open-math-agents/pull/196791) |
 
 ### E · To classify
 
@@ -138,7 +139,8 @@ facts or direct uses of known theorems, proved in Lean for a specific question.
 **Steps toward larger open problems.** Left to Solve splits hard problems into smaller steps, and we proved
 more than 200 of these. Most are steps toward Erdős problem #1052 (84) and #396 (10), plus steps of OEIS conjectures and
 of named conjectures such as Wieferich, Wilson and Wolstenholme primes, Sumner's conjecture and the Ramsey number R(4,5).
-Each step is a theorem in its own right, but none settles its parent problem. The full list is in the
+Each step is a theorem in its own right. Together, our steps settled one parent problem completely, the Nikolov–Rafailov
+conjecture above. The other steps do not settle their parent problems. The full list is in the
 [upstream pull requests](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Amuhuuh+is%3Amerged).
 
 ## Toolkit

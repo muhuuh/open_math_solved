@@ -25,7 +25,7 @@ We prove this for all finite sets and give a second, shorter proof for $A=\{2,3,
 | All finite sets | [`finite`](lean/Statement.lean#L16-L17) | [`ErdosIngham967.finite`](replay/FiniteReplay.lean#L10-L16) | [671 lines, 32,879 bytes](lean/Proof.lean) · 42 s |
 | The set $\{2,3,5\}$ | [`two_three_five`](lean/Statement.lean#L19-L20) | [`ErdosIngham967.two_three_five`](replay/ThreeReplay.lean#L10-L16) | [459 lines, 23,751 bytes](lean/ThreePrimes967.lean) · 36 s |
 
-- **Publication.** We published the [deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) first. On 13 December 2026 we added the [complete Lean checks](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b). This is an independent publication. We make no priority claim.
+- **Publication.** We published the [deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) first. On 13 December 2026 we added the [complete Lean checks](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b). This is the first published complete proof that we know of. It uses OpenAI’s proof of Schanuel’s theorem, published one day earlier. In November, [@LordMike](https://github.com/lefttosolve2/open-math-agents/blob/82be869213efd21622247284d2b095bfd27eec1b/reductions/Erdos967.erdos_967.variants.finite.R1.lean) had proved in Lean that the finite case follows from Schanuel’s conjecture.
 - **Proof of the input.** Lean’s kernel checked 103,684 declarations in 23 groups from [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/) of OpenAI’s solution. The two final theorems use that checked proof. Neither has a Schanuel hypothesis.
 - **Axioms and files.** The [check record](replay/checked.txt) lists the SHA-256 hashes and reports only `propext`, `Classical.choice` and `Quot.sound`. The times in the table cover just the two deductions, excluding the external proof.
 - **Scope of verification.** Lean checked both applications against [the formal targets](lean/Statement.lean#L12-L22). The exposition, worked example and historical discussion below are separate from those checks.
@@ -48,7 +48,7 @@ The [original problem][problem] also allowed infinite increasing sequences with 
 
 ## What this proof adds
 
-The [earlier discussion][forum] and [prior reductions][fr1] already connect Schanuel’s theorem with complex conjugation. The difficulty is that two equations need not give two independent constraints. We give an explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
+This is the first complete proof that we know of. That the finite case follows from Schanuel’s conjecture was sketched in [July 2026][forum], and @LordMike [proved it in Lean][fr1] in November. The delicate point is that two equations need not give two independent constraints. @LordMike settled it with Gauss’s lemma. We give a different, explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
 
 ## Proof at a glance
 
