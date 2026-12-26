@@ -10,12 +10,12 @@ For three points the power is 4. Take an equilateral triangle whose corners are 
 
 **New in this work** ([what "new" means](https://github.com/muhuuh/nikolov-rafailov-lean/blob/main/HISTORY.md#what-can-be-credited-to-this-work))
 
-**This is the first complete proof that we know of. It has been public since 10 December 2026.**
+**This is the first complete proof that we know of. It has been public since 9 December 2026.**
 
 - **The conjecture for every number of points**, wherever the points lie: inside the circle, on it or outside, at equal or different distances from the centre.
 - **The system of equations behind it**, for every number of unknowns, also when some of them are equal. This answers MathOverflow question 234062.
 
-[One-pager for a general audience](ONE_PAGER.md) · [Reproduce the Lean check](VERIFY.md) · [Original question](https://mathoverflow.net/questions/234062) · [Problem page](https://lefttosolve.com/p/mo-234062) · [All 104 original files, 10 December 2026](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab)
+[One-pager for a general audience](ONE_PAGER.md) · [Reproduce the Lean check](VERIFY.md) · [Original question](https://mathoverflow.net/questions/234062) · [Problem page](https://lefttosolve.com/p/mo-234062) · [All 104 original files](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab)
 
 [![A point walks around a circle. For the equilateral triangle the sum of the fourth powers of the distances stays at 99. For a triangle with one corner moved by 15 degrees the sum goes up and down between 86.3 and 111.7.](figures/walk.gif)](ONE_PAGER.md)
 
@@ -26,7 +26,7 @@ For three points the power is 4. Take an equilateral triangle whose corners are 
 | | |
 |---|---|
 | Tag | [**A · New result**](../../README.md#what-kind-of-result-is-it). The first complete proof that we know of. We searched GitHub, arXiv, Zenodo, Palomar, OpenAlex and the web on 24 December 2026, but not MathSciNet, Google Scholar, or Chinese and Russian sources. |
-| Dates | The proof was found between 7 and 9 December 2026. The [first part](https://github.com/lefttosolve2/open-math-agents/pull/228662) was merged on Left to Solve on 8 December and the [last part](https://github.com/lefttosolve2/open-math-agents/pull/238412) on 10 December 2026. The short step from the circle to the equations, known since 2017, was added in Lean on 24 December. |
+| Dates | The proof was found between 7 and 9 December 2026. The [first part](https://github.com/lefttosolve2/open-math-agents/pull/228662) was submitted to Left to Solve on 8 December and the [last part](https://github.com/lefttosolve2/open-math-agents/pull/238412) on 9 December 2026, 12:53 UTC. All parts were merged by 10 December, 01:32 UTC. The short step from the circle to the equations, known since 2017, was added in Lean on 24 December. |
 | Size | 104 original files, together with the final theorems about 310,000 lines. Most of them are numerical certificates. |
 | Build | 8 h 46 min of compile time on a laptop with a prebuilt Mathlib (Lean 4.33.1), 25 minutes on GitHub in 73 parts |
 | Axioms | `propext`, `Classical.choice`, `Quot.sound` |

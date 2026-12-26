@@ -47,7 +47,7 @@ Nikolov and Rafailov proved their conjecture for three points, and for any numbe
 
 ## What is proved here
 
-**The conjecture is true for every number of points and for every circle.** The points may lie inside the circle, on it or outside, near the centre or far away. The proof has been public since 10 December 2026. It is the first complete proof that we know of.
+**The conjecture is true for every number of points and for every circle.** The points may lie inside the circle, on it or outside, near the centre or far away. The proof has been public since 9 December 2026. It is the first complete proof that we know of.
 
 ## What remains open?
 
