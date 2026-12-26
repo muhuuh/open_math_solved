@@ -2,9 +2,9 @@
 
 [Dedicated edition with animation](https://github.com/muhuuh/fejes-toth-angle-sums) · [Full mathematical proof](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part0_intro.md) · [Lean verification](VERIFY.md) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) · [History and credit](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/HISTORY.md)
 
-Take $N$ lines through one point of $\mathbb R^d$, repetitions allowed. Any two of them enclose an angle between $0^\circ$ and $90^\circ$. **How large can the sum of all these angles be?**
+Take $N$ lines through one point of $ℝ^d$, repetitions allowed. Any two of them enclose an angle between $0^\circ$ and $90^\circ$. **How large can the sum of all these angles be?**
 
-Six lines that are spread out evenly in ordinary space reach $952^\circ$. Three piles of two at right angles reach $1080^\circ$. In 1959 L. Fejes Tóth conjectured for ordinary space that nothing beats three mutually orthogonal lines with the $N$ lines divided over them as evenly as possible. In $\mathbb R^d$ the same question asks for $d$ mutually orthogonal lines. Others have settled $d=2$ and $d=3$.
+Six lines that are spread out evenly in ordinary space reach $952^\circ$. Three piles of two at right angles reach $1080^\circ$. In 1959 L. Fejes Tóth conjectured for ordinary space that nothing beats three mutually orthogonal lines with the $N$ lines divided over them as evenly as possible. In $ℝ^d$ the same question asks for $d$ mutually orthogonal lines. Others have settled $d=2$ and $d=3$.
 
 **In each of the dimensions 4 to 52, we prove the conjecture for all but finitely many $N$. In every dimension, we prove it for two large families of arrangements with any number of lines, and Lean has checked this part.**
 
@@ -53,7 +53,7 @@ $$
 |---|---|---|
 | **1** | For $4\le d\le52$ the conjecture holds for all $N$ divisible by $d$, also in the form for measures and with a complete list of all best arrangements | 22 December 2026, **new**, the bound and the complete list |
 | **2** | For $4\le d\le52$ the conjecture holds for all $N\ge N_0(d)$, so only finitely many $N$ are left open in each of these dimensions | 22 December 2026, **new** |
-| **3** | In $\mathbb R^4$ the conjecture holds for all $N\le12$. In every dimension it holds for all $N\le2d$ | 22 December 2026, **new** for $d\ge4$, except at most $d+2$ lines, which were known |
+| **3** | In $ℝ^4$ the conjecture holds for all $N\le12$. In every dimension it holds for all $N\le2d$ | 22 December 2026, **new** for $d\ge4$, except at most $d+2$ lines, which were known |
 | **4** | In every dimension the bound holds for $d$ mutually orthogonal lines, each repeated at least $3.5(m-1)$ times, and $m$ further lines in any position | 24 December 2026, **new** for $d\ge4$ |
 | **5** | In every dimension and for every $N$ the bound holds if all lines are spanned by vectors with nonnegative coordinates in one common orthonormal basis. It also holds for any lines inside mutually orthogonal planes and lines, together with any number of copies of one more line | 24 December 2026, **new** for $d\ge4$. We found the case of at most two nonzero coordinates in one common basis on 22 December 2026, and [B. Stone published it first](#prior-work-and-credits) |
 
@@ -76,7 +76,7 @@ def PlanesAndOneLine : Prop :=
 
 1. **Three lines at a time.** Result 1 is a three-point bound, carried by induction on the dimension. The last inequality involves only three lines, and four checks with interval arithmetic cover all 49 dimensions. [Part 1](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part1_measure.md)
 2. **Very many lines.** Counterexamples with more and more lines would come close to one of the best distributions of result 1. A direct estimate and Turán's theorem exclude them. [Part 2](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part2_large_N.md)
-3. **A smallest counterexample.** Result 3 extends the inequality of Chen, Hu and Xu by one more group of lines in $\mathbb R^4$. Two exact certificates close the last pattern, five lines with only acute angles. [Part 3](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part3_nine_to_eleven.md)
+3. **A smallest counterexample.** Result 3 extends the inequality of Chen, Hu and Xu by one more group of lines in $ℝ^4$. Two exact certificates close the last pattern, five lines with only acute angles. [Part 3](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part3_nine_to_eleven.md)
 4. **Rounding to one basis.** Every line gets one of $d$ orthogonal axes as a label, some of them at random. At most $d$ classes force some number of pairs into a common class. [Part 4](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part4_near_best_sets.md) · [`Theorem4.lean`](lean/Theorem4.lean#L2065)
 5. **Splitting lines.** One of the orthogonal components of a line can replace it without lowering the sum of the angles, if certain signs agree. [Section 4.8](https://github.com/muhuuh/fejes-toth-angle-sums/blob/main/part4_near_best_sets.md#48-a-larger-family-splitting-the-lines) · [`Final.lean`](lean/Final.lean#L2177)
 

@@ -64,12 +64,12 @@ $$
 L_q=\log q,\qquad c=-1-it,\qquad x_q=\exp(cL_q).
 $$
 
-Unique factorization shows that the $L_q$ are linearly independent over $\mathbb Q$. In a rational linear relation among the $2k$ numbers $L_q,cL_q$, taking imaginary parts forces every coefficient of a $cL_q$ to vanish because $t\ne 0$. Taking real parts then gives the same conclusion for the remaining coefficients.
+Unique factorization shows that the $L_q$ are linearly independent over $ℚ$. In a rational linear relation among the $2k$ numbers $L_q,cL_q$, taking imaginary parts forces every coefficient of a $cL_q$ to vanish because $t\ne 0$. Taking real parts then gives the same conclusion for the remaining coefficients.
 
-Apply [Schanuel's theorem][sc] to these $2k$ inputs. Together with their exponentials they generate a field of transcendence degree at least $2k$ over $\mathbb Q$. Since $\exp L_q=q$, this field lies in
+Apply [Schanuel's theorem][sc] to these $2k$ inputs. Together with their exponentials they generate a field of transcendence degree at least $2k$ over $ℚ$. Since $\exp L_q=q$, this field lies in
 
 $$
-\mathbb Q\big(c,(L_q)_{q\in P},(x_q)_{q\in P}\big).
+ℚ\big(c,(L_q)_{q\in P},(x_q)_{q\in P}\big).
 $$
 
 Adjoining $c$ and the $k$ logarithms increases transcendence degree by at most $k+1$. Thus the $x_q$ have transcendence degree at least $k-1$. We can choose $p\in P$ such that the $x_q$ with $q\ne p$ are algebraically independent. The [Lean proof](lean/Proof.lean#L223-L257) takes a maximal independent subset and bounds its cardinality from below.
@@ -94,7 +94,7 @@ A zero of the sum would therefore be a common zero of $F$ and $G$. The next step
 
 ## 3. A resultant that survives reduction modulo $p$
 
-Use $X_p$ as the polynomial variable and $R=\mathbb Z[X_q:q\in P,\ q\ne p]$ as coefficient ring. Set $d=v_p(M)>0$. Both polynomials have degree $d$ in $X_p$. For $F$ this follows from the definition of the least common multiple. For $G$ use the term from $n=1$.
+Use $X_p$ as the polynomial variable and $R=ℤ[X_q:q\in P,\ q\ne p]$ as coefficient ring. Set $d=v_p(M)>0$. Both polynomials have degree $d$ in $X_p$. For $F$ this follows from the definition of the least common multiple. For $G$ use the term from $n=1$.
 
 Let $H\in R$ be the resultant with degree bounds $(d,d)$. If $F(x)=G(x)=0$, the [Bézout identity for the resultant](lean/Proof.lean#L279-L285) gives $H((x_q)_{q\ne p})=0$.
 
@@ -106,7 +106,7 @@ $$
 H\bmod p=a^d b^d\ne0.
 $$
 
-This is where using the [fixed-degree resultant](lean/Proof.lean#L271-L297) matters. The degree of $G$ has just dropped to zero. Consequently $H$ is a nonzero polynomial over $\mathbb Z$. Algebraic independence of the remaining $x_q$ rules out its vanishing there. This contradiction proves the assertion. When $k=1$ the resultant is simply a nonzero integer.
+This is where using the [fixed-degree resultant](lean/Proof.lean#L271-L297) matters. The degree of $G$ has just dropped to zero. Consequently $H$ is a nonzero polynomial over $ℤ$. Algebraic independence of the remaining $x_q$ rules out its vanishing there. This contradiction proves the assertion. When $k=1$ the resultant is simply a nonzero integer.
 
 The [arithmetic specialization](lean/Proof.lean#L562-L615) verifies which coefficients survive and why they cannot cancel. The [deduction for all finite sets](lean/Proof.lean#L617-L668) includes the empty set and $t=0$.
 
