@@ -46,7 +46,7 @@ and how in everyday words, and what it means.
 
 - [erdos-967 · Finite sums in the Erdős–Ingham problem](erdos-967-finite/README.md). Lean 4.34.1 [checked both proofs end to end](erdos-967-finite/VERIFY.md), for all finite sets and separately for $\{2,3,5\}$.
 - [Fejes Tóth's conjecture · Sums of angles between lines in four and more dimensions](fejes-toth-angles-between-lines-4d-and-up/README.md). Proved for all but finitely many numbers of lines in each of the dimensions 4 to 52, with written proofs and partly with computer checks. Lean 4.33.1 [checked two large families in every dimension](fejes-toth-angles-between-lines-4d-and-up/VERIFY.md).
-- [The Lih–Wang permanent conjecture · One coin for everybody, or one coin each?](lih-wang-permanent-conjecture/README.md). Proved for every order from 10,400 up and for the orders 6 to 11, and for the orders in between for all matrices far from the even matrix, all matrices close to it and fifteen further classes, with written proofs and [computer checks](lih-wang-permanent-conjecture/VERIFY.md), not yet in Lean.
+- [The Lih–Wang permanent conjecture · One coin for everybody, or one coin each?](lih-wang-permanent-conjecture/README.md). Proved for every order from 4,300 up and for the orders 6 to 11, and for the orders in between for all matrices far from the even matrix, all matrices close to it and fifteen further classes, with written proofs and [computer checks](lih-wang-permanent-conjecture/VERIFY.md), not yet in Lean.
 
 ## Published from Left to Solve
 

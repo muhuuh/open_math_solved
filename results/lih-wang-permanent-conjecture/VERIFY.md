@@ -13,7 +13,7 @@
 
 ## A first check
 
-This takes about seven minutes and checks both identities for order 6 and the numbers for the large orders. You need Git and Python 3.
+This takes about half an hour and checks both identities for order 6 and the numbers for the large orders. You need Git and Python 3.
 
 ```sh
 git clone https://github.com/muhuuh/lih-wang-permanent
